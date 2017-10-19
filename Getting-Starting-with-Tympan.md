@@ -10,10 +10,10 @@
 
 ------------------------------
 ------------------------------
-#Examine Hardware
+# Examine Hardware
 
 
-###You should have received:
+### You should have received:
 - A 3D printed case (colors may vary) which encloses
 	- Tympan Audio Board 
 	- Modified Teensy 3.6 programmed with the WDRC_8BandComp_wExp_wBT
@@ -22,10 +22,10 @@
 
 ![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Tympan.png)
 
-###Place Holder Image
+### Place Holder Image
 ![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Tympan.png)
 
-###Additional items you will need:
+### Additional items you will need:
 - PC with USB port
 - Software
 	- Arduino IDE 
@@ -35,42 +35,42 @@
 - Github account (optional)
 
 
-#Install Software
+# Install Software
 
 Before being able to use the Typman it will need to be programmed utilizing the Arduino IDE software with Add-Ons. You will also have access to the Tympan Library, an open source platform in Github with example files for tying out different audio algorithms or features of the system.
 
 Go through the following steps to ensure your PC has the correct software before plugging in your Tympan. 
 
-###Arduinio IDE and Teensyduino Add-On
+### Arduinio IDE and Teensyduino Add-On
 
 
 - Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
 	- Open the Arduino after install to fully initialize then close it before the next step
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). You will be asked if you want to install a bunch of libraries. You can say "yes" to all or be selective.
 
-###Tympan Library
+### Tympan Library
 
 - Go to the [Tympan Library](https://github.com/Tympan/Tympan_Library "Tympan Library") in Github. 
 	- If you are familiar with Github, select *Clone or download* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries\Tympan_Library`
 	- If you are not familiar with Github, select *Clone or download* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries\Tympan_Library`
 	
-#Connect the Tympan to Arduino IDE
+# Connect the Tympan to Arduino IDE
 
-###Set up the Arduino IDE
+### Set up the Arduino IDE
 - Re-open the Arduino IDE
 - Under *Tools* menu, choose *Board* and select *Teensy 3.6*
 - Under *Tools* menu, choose *USB Type* and select *Serial + MIDI + Audio*
 
-###Connect Tympan to PC
+### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see orange LED lights
 - Power the Tympan "on" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
 NOTE: if you already had the Tympan plugged in, prior to starting this section, you may need to power cycle the unit
 
 
-#Try Some Examples
+# Try Some Examples
 
-###Audio Pass-Thru
+### Audio Pass-Thru
 
 This program is a basic input (microphone) to output (headphones) program and does not apply any gain, so the blue volume (gain) knob will not function.
 
@@ -82,7 +82,7 @@ This program is a basic input (microphone) to output (headphones) program and do
 - The program is now loaded on the the Tympan and you can unplug the USB and walk around, hearing things in your environment differently than before
 
 
-###Basic Gain
+### Basic Gain
 
 This is also a basic input and output program, but one that does apply gain.
 
@@ -92,7 +92,7 @@ This is also a basic input and output program, but one that does apply gain.
 - **Compile** or **Upload** the program by select the right facing arrow
 
 
-###Open the Serial Monitor
+### Open the Serial Monitor
 
 - Make sure Tympan is connected by USB to your PC
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
