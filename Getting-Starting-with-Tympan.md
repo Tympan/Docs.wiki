@@ -20,8 +20,6 @@
 - USB Cable 
 - Rechargeable Li-ion battery included on board
 
-![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Tympan.png)
-
 ### Place Holder Image
 ![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Tympan.png)
 
