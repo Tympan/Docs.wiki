@@ -1,6 +1,6 @@
 # Getting started with Tympan
 
-1. [What's in the Box](#what's-in-the-box)
+1. [What's in the Box?](#what's-in-the-box)
 
 2. [Install Software](#install-software)
 
