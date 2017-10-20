@@ -67,10 +67,11 @@ Go through the following steps to ensure your PC has the correct software before
 
 - You will be asked to choose libraries to install and can select them "All", "None" or choose individually. 
 
+
 ![Teensy](https://github.com/Tympan/Docs/blob/master/Images/Teensy.png)
 
 
--If you prefer not to install all the libraries, it is recommended you start with at least **Audio, Bounce2, FreqCount, FreqMeasure, i2c_t3, SerialFlash, Snooze, and SPIFlash.**
+- If you prefer not to install all the libraries, it is recommended you start with at least **Audio, Bounce2, FreqCount, FreqMeasure, i2c_t3, SerialFlash, Snooze, and SPIFlash.**
 
 ### Tympan Library
 
