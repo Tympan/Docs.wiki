@@ -1,6 +1,6 @@
 # Getting started with Tympan
 
-1. [Examine Hardware](#examine-hardware)
+1. [What's in the Box](#what's-in-the-box)
 
 2. [Install Software](#install-software)
 
@@ -10,8 +10,9 @@
 
 ------------------------------
 ------------------------------
-# Examine Hardware
+# What's in the Box?
 
+![Tympan](https://github.com/Tympan/Docs/blob/master/Images/out-of-the-box.jpg)
 
 ### You should have received:
 - A 3D printed case (colors may vary) which encloses
@@ -20,15 +21,14 @@
 - USB Cable 
 - Rechargeable Li-ion battery included on board
 
-### Place Holder Image
-![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Tympan.png)
+![WITB](https://github.com/Tympan/Docs/blob/master/Images/WITB.png)
 
 ### Additional items you will need:
 - PC with USB port
 - Software
 	- Arduino IDE 
 	- Teensyduino Add-On
-- Headphones 
+- Headphones or earbuds
 - External Microphone (optional)
 - Github account (optional)
 
@@ -43,8 +43,15 @@ Go through the following steps to ensure your PC has the correct software before
 
 
 - Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
+
+![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/ArduinoDL.png)
 	- Open the Arduino after install to fully initialize then close it before the next step
+	![Arduino](https://github.com/Tympan/Docs/blob/master/Images/Arduino.png)
+
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). You will be asked if you want to install a bunch of libraries. You can say "yes" to all or be selective.
+
+![TeensyDL](https://github.com/Tympan/Docs/blob/master/Images/TeensyDL.png)
+
 
 ### Tympan Library
 
