@@ -19,7 +19,7 @@
 	- Tympan Audio Board 
 	- Modified Teensy 3.6 programmed with the WDRC_8BandComp_wExp_wBT
 - USB Cable 
-- Rechargeable Li-ion battery included on Audion Board
+- Rechargeable Li-ion battery included on Audio Board
 
 ![WITB](https://github.com/Tympan/Docs/blob/master/Images/WITB.png)
 
