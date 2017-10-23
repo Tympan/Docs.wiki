@@ -12,7 +12,8 @@
 ------------------------------
 # What's in the Box?
 
-<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="300">
+<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="300" text float="right" alt"Tympan">
+# What's in the Box?
 
 ![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg)
 
