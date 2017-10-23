@@ -12,10 +12,8 @@
 ------------------------------
 # What's in the Box?
 
-<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="300" float="right" alt"Tympan">
-# What's in the Box?
+<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="500" float="right" alt="Tympan">
 
-![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg)
 
 ### You should have received:
 - A 3D printed case which encloses
@@ -46,19 +44,17 @@ Go through the following steps to ensure your PC has the correct software before
 
 ### Arduinio IDE and Teensyduino Add-On
 
-
 - Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
-
 
 ![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/ArduinoDL.png)
 
-
 - Open the Arduino after install to fully initialize then close it before the next step
 
+<p align="center">
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Arduino.png" alt="Arduino-DownLoad">
+</p>
 
-![Arduino](https://github.com/Tympan/Docs/blob/master/Images/Arduino.png)
-
-
+<b><b>
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
 
 
