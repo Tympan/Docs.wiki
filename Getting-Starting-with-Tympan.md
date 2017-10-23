@@ -12,6 +12,8 @@
 ------------------------------
 # What's in the Box?
 
+<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="200"
+
 ![Tympan](https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg)
 
 ### You should have received:
