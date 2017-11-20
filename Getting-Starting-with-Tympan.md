@@ -23,7 +23,9 @@
 - Rechargeable Li-ion battery included on Audio Board
 
 
-![WITB](https://github.com/Tympan/Docs/blob/master/Images/WITB.png)
+![WITB](https://github.com/Tympan/Docs/blob/master/Images/WITB-2.png)
+
+<div align="middle"><img src="/WITB-2.png" width="60%"/></div>
 
 
 ### Additional items you will need:
