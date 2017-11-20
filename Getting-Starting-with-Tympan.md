@@ -1,19 +1,17 @@
 # Getting started with Tympan
 
-1. [What's in the Box?](#what's-in-the-box)
+1. [What's in the Box?](#whats-in-the-box)
 
 2. [Install Software](#install-software)
 
-3. [Connect the Tympan to Arduino IDE](#connect-the-typman-to-arduino-ide)
+3. [Connect the Tympan to Arduino IDE](#connect-the-tympan-to-arduino-ide)
 
 4. [Try Some Examples](#try-some-examples)
 
 ------------------------------
 ------------------------------
 # What's in the Box?
-
-<img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="500" float="right" alt="Tympan">
-
+<div align="left" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="40%"/></div>
 
 ### You should have received:
 - A 3D printed case which encloses
@@ -23,9 +21,7 @@
 - Rechargeable Li-ion battery included on Audio Board
 
 
-![WITB](https://github.com/Tympan/Docs/blob/master/Images/WITB-2.png)
-
-<div align="middle"><img src="/WITB-2.png" width="60%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/WITB-2.png" width="60%"/></div>
 
 
 ### Additional items you will need:
@@ -60,16 +56,11 @@ Go through the following steps to ensure your PC has the correct software before
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
 
 
-![TeensyDL](https://github.com/Tympan/Docs/blob/master/Images/TeensyDL.png)
-
-
-![Teensy1](https://github.com/Tympan/Docs/blob/master/Images/Teensy1.png)
-
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy1.png" width="50%"/></div>
 
 - You will be asked to choose libraries to install and can select them "All", "None" or choose individually. 
 
-
-![Teensy](https://github.com/Tympan/Docs/blob/master/Images/Teensy.png)
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy.png" width="50%"/></div>
 
 
 - If you prefer not to install all the libraries, it is recommended you start with at least **Audio, Bounce2, FreqCount, FreqMeasure, i2c_t3, SerialFlash, Snooze, and SPIFlash.**
@@ -84,8 +75,8 @@ Go through the following steps to ensure your PC has the correct software before
 	
 - If you are not familiar with Github, select *Clone or download* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries\Tympan_Library`
 
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png" width="70%"/></div>
 
-![ExtractLibrary](https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png)
 - Under Windows, Arduino stores all the add-on libraries within the My Documents folder.
 
 [Click this link if you would like more information on Installing an Arduino Library](https://learn.sparkfun.com/tutorials/installing-an-arduino-library "Installing Arduino Library")
@@ -97,24 +88,21 @@ Go through the following steps to ensure your PC has the correct software before
 - Re-open the Arduino IDE
 - Under *Tools* menu, choose *Board* and select *Teensy 3.6*
 
-![Teensy-3.6](https://github.com/Tympan/Docs/blob/master/Images/Teensy-3.6.png)
-
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy-3.6.png" width="70%"/></div>
 
 - Under *Tools* menu, choose *USB Type* and select *Serial + MIDI + Audio*
 
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USBType.png" width="70%"/></div>
 
-![USBType](https://github.com/Tympan/Docs/blob/master/Images/USBType.png)
 
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see orange LED lights
 
-![Tympan](https://github.com/Tympan/Docs/blob/master/Images/TympOrange2.png)
-
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympOrange2.png" width="70%"/></div>
 
 - Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
-
-![PowerOn](https://github.com/Tympan/Docs/blob/master/Images/Power-On.png)
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On.png" width="70%"/></div>
 
 NOTE: if you already had the Tympan plugged in, prior to starting this section, you may need to power cycle the unit
 
@@ -130,13 +118,12 @@ This program is a basic input (microphone) to output (headphones) program and do
 - Highlight the *Tympan Library* and select *Basic* then *AudioPassThru*
 - **Compile** or **Upload** the program by select the right facing arrow
 
-![Compile](https://github.com/Tympan/Docs/blob/master/Images/Compile.png)
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Compile.png" width="70%"/></div>
 
 
 - Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the enhanced audio
 
-
-![Headphones](https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack.png)
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack.png" width="70%"/></div>
 
 
 - The program is now loaded on the the Tympan and you can unplug the USB and walk around, hearing things in your environment differently than before
@@ -148,7 +135,7 @@ This is also a basic input and output program, but one that does apply gain.
 
 **WARNING NOTE: Before putting on headphones with this program make sure the *Gain* is turned all the way down, by turning the *Blue Knob* all the way to the left, then slowly increase the Gain to a comfortable setting.**
 
-![Volume](https://github.com/Tympan/Docs/blob/master/Images/Volume.png)
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Volume.png" width="70%"/></div>
 
 
 - Under *File* menu, select *Examples*, *Tympan Library*, *Basic*, *BasicGain*
@@ -160,14 +147,13 @@ This is also a basic input and output program, but one that does apply gain.
 - Make sure Tympan is connected by USB to your PC
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
 
-![ComPort](https://github.com/Tympan/Docs/blob/master/Images/ComPort.png)
-
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort.png" width="70%"/></div>
 
 - Under *Tools* menu, select *Serial Monitor*. A new pop up window will appear
 - Start to slowly turn the Blue Knob and observe the volume level changes in the Serial Monitor window.
 
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/SerialMonitor.png" width="70%"/></div>
 
-![Serial-Monitor](https://github.com/Tympan/Docs/blob/master/Images/SerialMonitor.png)
 
 
 
