@@ -36,7 +36,7 @@
 
 # Install Software
 
-Before being able to use the Typman it will need to be programmed utilizing the Arduino IDE software with Add-Ons. You will also have access to the Tympan Library, an open source platform in Github with example files for tying out different audio algorithms or features of the system.
+Before being able to use the Typman it will need to be programmed utilizing the Arduino IDE software with Add-Ons. You will also have access to the Tympan Library, an open source platform in Github with example files for trying out different audio algorithms or features of the system.
 
 Go through the following steps to ensure your PC has the correct software before plugging in your Tympan. 
 
@@ -78,6 +78,10 @@ Go through the following steps to ensure your PC has the correct software before
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png" width="70%"/></div>
 
 - Under Windows, Arduino stores all the add-on libraries within the My Documents folder.
+- For some reason, Arduino changes the name of the file by appending the word "master". Rename the file by deleting the word "master" as shown below. 
+
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Master.png" width="70%"/></div>
+
 
 [Click this link if you would like more information on Installing an Arduino Library](https://learn.sparkfun.com/tutorials/installing-an-arduino-library "Installing Arduino Library")
 
@@ -96,9 +100,9 @@ Go through the following steps to ensure your PC has the correct software before
 
 
 ### Connect Tympan to PC
-- Using the micro USB cable, connect Tympan to PC, you will see orange LED lights
+- Using the micro USB cable, connect Tympan to PC, you will see red LED lights indicating the Tympan is charging
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympOrange2.png" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Red-LED.png" width="70%"/></div>
 
 - Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
@@ -121,9 +125,9 @@ This program is a basic input (microphone) to output (headphones) program and do
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Compile.png" width="70%"/></div>
 
 
-- Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the enhanced audio
+- Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the  audio as it passes through from microphone to earphone.
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack.png" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack2.png" width="70%"/></div>
 
 
 - The program is now loaded on the the Tympan and you can unplug the USB and walk around, hearing things in your environment differently than before
@@ -153,6 +157,10 @@ This is also a basic input and output program, but one that does apply gain.
 - Start to slowly turn the Blue Knob and observe the volume level changes in the Serial Monitor window.
 
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/SerialMonitor.png" width="70%"/></div>
+
+After playing with these first two programs, go forth and try out many more examples from the Library!!!
+
+
 
 
 
