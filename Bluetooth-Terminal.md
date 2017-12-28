@@ -1,0 +1,1 @@
+This will be the help Docs for setting up the Bluetooth Serial Monitor Terminal
