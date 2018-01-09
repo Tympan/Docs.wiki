@@ -158,12 +158,8 @@ This is also a basic input and output program, but one that does apply gain.
 
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/SerialMonitor.png" width="70%"/></div>
 
-After playing with these first two programs, go forth and try out many more examples from the Library!!!
+After playing with these first two programs, go forth and try out many more examples from the Library! 
 
+Below is a table with a brief synopsis of some of functionality of the available programs.
 
-
-
-
-
-
-
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Examples.png" width="70%"/></div>
