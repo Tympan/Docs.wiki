@@ -15,7 +15,7 @@ If you have not yet installed the Tympan Library from GitHub, you can skip this 
 - Locate the Tympan Library Folder in your documents. It will most likely be in a file path similar to: `C:\Users\amv\Documents\Arduino\libraries`.
 - Move or delete this file. You will be re-installing it using the GitHub Desktop
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Tymp-lib-delete.png" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Tymp-lib-delete.png" width="90%"/></div></b>
 
 # Install GitHub Desktop
 
@@ -29,15 +29,15 @@ You will not need a GitHub account to complete this step. Creating an account is
 	- Sign into GitHub
 	- Skip this step
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/GH-Welcome.png" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/GH-Welcome.png" width="90%"/></div></b>
 
 - If you choose to *Skip this step* you will be directed to a configuration screen. Enter your name or alias and a valid email address.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Git-Config.png" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Git-Config.png" width="90%"/></div></b>
 
 - Whether you have signed in or configured git you should now be viewing your GitHub Desktop home screen. To retrieve the Tympan_Library, select **Clone a repository**
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone.png" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone.png" width="90%"/></div></b>
 
 - A pop up window will appear where you will need to enter:
 	- [Repository URL](#location-of-the-repository)
@@ -49,10 +49,10 @@ You can find the location of the repository at the [Tympan Library](https://gith
 
 - Select **Clone or download** and a pop down with with web URL will appear. Simply copy and paste this URL into the *Repository URL* field on the GitHub desktop. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/url.png" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/url.png" width="90%"/></div></b>
 
 ## File Path Location
 > **NOTE: It is important to choose the same file path the Tympan_library was previously located, in the Arduino folder. This is where the Arduino will look for the file.**
 
-<b><div aligh="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone2.png" width="60%"/><div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone2.png" width="90%"/><div></b>
 
