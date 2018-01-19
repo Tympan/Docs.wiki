@@ -16,7 +16,7 @@ If you have not yet installed the Tympan Library from GitHub, you can skip this 
 - Locate the Tympan Library Folder in your documents. It will most likely be in a file path similar to: `C:\Users\amv\Documents\Arduino\libraries`.
 - Move or delete this file. You will be re-installing it using the GitHub Desktop
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Tymp-lib-delete.png" width="80%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Tymp-lib-delete.png" width="100%"/></div></b>
 
 # Install GitHub Desktop
 
@@ -30,15 +30,15 @@ You will not need a GitHub account to complete this step. Creating an account is
 	- Sign into GitHub
 	- Skip this step
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/GH-Welcome.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/GH-Welcome.png" width="100%"/></div></b>
 
 - If you choose to *Skip this step* you will be directed to a configuration screen. Enter your name or alias and a valid email address.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Git-Config.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Git-Config.png" width="100%"/></div></b>
 
 - Whether you have signed in or configured git you should now be viewing your GitHub Desktop home screen. To retrieve the Tympan_Library, select **Clone a repository**
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone.png" width="100%"/></div></b>
 
 - A pop up window will appear where you will need to enter:
 	- [Repository URL](#location-of-the-repository)
@@ -50,21 +50,21 @@ You can find the location of the repository at the [Tympan Library](https://gith
 
 - Select **Clone or download** and a pop down with web URL will appear. Simply copy and paste this URL into the *Repository URL* field on the GitHub desktop. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/url.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/url.png" width="100%"/></div></b>
 
 ## File Path Location
 > **NOTE: It is important to choose the same file path the Tympan_library was previously located, in the Arduino folder. This is where the Arduino will look for the file.**
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone2.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone2.png" width="100%"/></div></b>
 
 
 - Select **Clone** and the Tympan_library should now be part of your GitHub Desktop. Select the **History** tab to see the latest efforts and commits in the library.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tympan-lib.png" width="90%"/></div></b> 
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tympan-lib.png" width="100%"/></div></b> 
 
 - Return to the original location of the Tympan-library folder to make sure it is there as expected. Open the folder and notice the new *.git* files that indicate it's pairing with the GitHub desktop. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tymp-lib-git.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tymp-lib-git.png" width="100%"/></div></b>
 
 # Fetch Library Updates
 
@@ -72,11 +72,11 @@ You can find the location of the repository at the [Tympan Library](https://gith
 
 - If there are any changes, the field will change to say **Pull origin** with a number and down arrow indicating how many committed changes have been made since your last fetch. Select **Pull origin** to commit those changes to your computer. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/fetch.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/fetch.png" width="100%"/></div></b>
 
 - Once pulled all the changes will show up in detail in under the History tab.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/changes.png" width="90%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/changes.png" width="100%"/></div></b>
 
 This is a very easy and simple way to stay updated on any new programs or changes that may occur as the Tympan evolves. You can **Fetch Origin** just before each play session with your Tympan, or stay up to date with changes on the [Tympan Forum](https://forum.tympan.org/) and fetch new material as you hear about it. 
 
