@@ -4,7 +4,8 @@ This page will walk through the steps for installing and using GitHub Desktop on
 
 1. [Move Current Tympan_Library Folder](#move-current-tympan_library)
 2. [Install GitHub Desktop](#install-github-desktop)
-3. [Fetch Library Updates](#fetch-library-updates)
+3. [Clone Tympan Library Repository](#cloning-a-repository)
+4. [Fetch Library Updates](#fetch-library-updates)
 
 
 
@@ -37,6 +38,10 @@ You will not need a GitHub account to complete this step. Creating an account is
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Git-Config.png" width="100%"/></div></b>
 
 - Whether you have signed in or configured git you should now be viewing your GitHub Desktop home screen. To retrieve the Tympan_Library, select **Clone a repository**
+
+# Cloning a Repository
+
+By cloning a repository, you have access to all of the material normally stored on the GitHub project page. This allows files to be updated and transferred easily without having to download zip files. You will also be able to view changes in the repository line-by-line, a very helpful approach to modifying your own code or understanding the changes implemented by others.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone.png" width="100%"/></div></b>
 
@@ -78,7 +83,7 @@ You can find the location of the repository at the [Tympan Library](https://gith
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/changes.png" width="100%"/></div></b>
 
-This is a very easy and simple way to stay updated on any new programs or changes that may occur as the Tympan evolves. You can **Fetch Origin** just before each play session with your Tympan, or stay up to date with changes on the [Tympan Forum](https://forum.tympan.org/) and fetch new material as you hear about it. 
+This is a very easy and simple way to stay updated on any new programs or changes that may occur as the Tympan evolves. You can **Fetch origin** just before each play session with your Tympan, or follow the conversations on the [Tympan Forum](https://forum.tympan.org/) and fetch new material as it becomes the latest buzz. 
 
 
 
