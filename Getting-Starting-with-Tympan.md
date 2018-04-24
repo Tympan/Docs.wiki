@@ -18,7 +18,7 @@
 ### You should have received:
 - A 3D printed case which encloses
 	- Tympan Audio Board 
-	- Modified Teensy 3.6 programmed with the WDRC_8BandComp_wExp_wBT
+	- Modified Teensy 3.6 programmed with the WDRC_8BandFIR_wBT
 - USB Cable 
 - Rechargeable Li-ion battery included on Audio Board
 
