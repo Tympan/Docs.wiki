@@ -110,6 +110,11 @@ Go through the following steps to ensure your PC has the correct software before
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On.png" width="70%"/></div></b>
 
+### Select COM port
+- Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort.png" width="70%"/></div></b>
+
 NOTE: if you already had the Tympan plugged in, prior to starting this section, you may need to power cycle the unit
 
 
@@ -152,8 +157,6 @@ This is also a basic input and output program, but one that does apply gain.
 
 - Make sure Tympan is connected by USB to your PC
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
-
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort.png" width="70%"/></div></b>
 
 - Under *Tools* menu, select *Serial Monitor*. A new pop up window will appear
 - Start to slowly turn the Blue Knob and observe the volume level changes in the Serial Monitor window.
