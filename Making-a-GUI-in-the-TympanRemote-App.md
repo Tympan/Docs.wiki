@@ -1,0 +1,36 @@
+The TympanRemote App allows you to control your Tympan from your mobile device.  The TympanRemote App is unique because it allows you, the programmer of the Tympan, to create a graphical interface on the mobile device.  You program the Tympan and your code on the Tympan tells the mobile device what to display.  You do not need to know how to program for Android or iOS, you just need to know how to program for the Tympan (ie, Arduino).  Magic!
+
+The TympanRemote app is available for free on the Android Play Store ([here](https://play.google.com/store/apps/details?id=com.creare.tympanRemote&hl=en)) or the Apple App Store (not yet available).
+
+# User-Defined Pages
+
+The primary way to generate your own buttons and text on the mobile device is to create user-defined pages.  You can create as many or as few pages as you would like.  Each page can have groups of text or buttons.  Within each group are the individual text or buttons.  Once the buttons are defined by your program running on the Tympan, the buttons can send commands back to the Tympan.  Furthermore, even after you've created the buttons and text elements, your program on the Tympan can also update the state of the buttons and text elements.  
+
+When the TympanRemote App first connects over Bluetooth to the Tympan, it sends the letter "J" as a command to the Tympan.  Upon receiving this "J", hour Tympan program should reply with a JSON object that defines the graphical user interface (GUI) that the TympanRemote App should display.  Here is an example:
+
+```
+char jsonConfig[] = "JSON={"
+    "'icon':'creare.png',"
+    "'pages':["
+       "{'title':'Audio Processing','cards':["
+        "{'name':'Highpass Cutoff (Hz)','buttons':[{'label': 'Lower', 'width':'4', 'cmd': 'F'},{'label': '', 'width':'4', 'id':'hp_Hz'},{'label': 'Higher', 'width':'4', 'cmd': 'f'}]},"
+        "{'name':'Linear Gain (dB)',     'buttons':[{'label': 'Lower', 'cmd' :'A', 'width':'4'},{'label': '', 'width':'4', 'id':'V_linGain'},{'label': 'Higher', 'cmd': 'a', 'width':'4'}]},"
+        "{'name':'Compressor Settings','buttons':[{'label':'Screen To the Right'}]}"  //don't have a trailing comma on this last one
+      "]},"      
+      "{'title':'WDRC Settings','cards':["
+        "{'name':'Comp Knee (dB SPL)',    'buttons':[{'label': 'Lower', 'cmd' :'Z', 'width':'4'},{'label': '', 'width':'4', 'id':'V_compKnee'},{'label': 'Higher', 'cmd': 'z', 'width':'4'}]},"
+        "{'name':'Compression Ratio',     'buttons':[{'label': 'Lower', 'cmd' :'V', 'width':'4'},{'label': '', 'width':'4', 'id':'V_compRatio'},{'label': 'Higher', 'cmd': 'v', 'width':'4'}]},"
+        "{'name':'Limiter Knee (dB SPL)', 'buttons':[{'label': 'Lower', 'cmd' :'L', 'width':'4'},{'label': '', 'width':'4', 'id':'V_limKnee'},{'label': 'Higher', 'cmd': 'l', 'width':'4'}]},"//no trailing comma on last one
+        "{'name':'System Settings','buttons':[{'label':'Screen To the Right'}]}"  //don't have a trailing comma on this last one
+      "]},"      
+      "{'title':'System Settings','cards':["
+        "{'name':'Record to SD Card','buttons':[{'label':'Start', 'cmd':'r', 'id':'recordStart'},{'label':'Stop', 'cmd':'s'}]},"
+        "{'name':'CPU Reporting',    'buttons':[{'label':'Start', 'cmd':'c', 'id':'cpuStart'}   ,{'label':'Stop', 'cmd':'C'}]}" //don't have a trailing comma on this last one
+      "]}"   //don't have a trailing comma on this last one.                         
+    "]"
+  "}";
+  myTympan.println(jsonConfig);
+```
+
+
+# Built-In Pages
