@@ -1,0 +1,1 @@
+The Tympan Remote App allows you to control your Tympan from your mobile device.
