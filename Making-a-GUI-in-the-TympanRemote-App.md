@@ -10,7 +10,6 @@ When the TympanRemote App first connects over Bluetooth to the Tympan, it sends 
 
 ```
 char jsonConfig[] = "JSON={"
-    "'icon':'creare.png',"
     "'pages':["
        "{'title':'Audio Processing','cards':["
         "{'name':'Highpass Cutoff (Hz)','buttons':[{'label': 'Lower', 'width':'4', 'cmd': 'F'},{'label': '', 'width':'4', 'id':'hp_Hz'},{'label': 'Higher', 'width':'4', 'cmd': 'f'}]},"
