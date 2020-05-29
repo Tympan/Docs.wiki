@@ -146,7 +146,7 @@ This is also a basic input and output program, but one that does apply gain.
 
 **WARNING NOTE: Before putting on headphones with this program make sure the *Gain* is turned all the way down, by turning the *Blue Knob* all the way to the left, then slowly increase the Gain to a comfortable setting.**
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Volume.png" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Volume-5_2020.PNG" width="70%"/></div>
 
 
 - Under *File* menu, select *Examples*, *Tympan Library*, *Basic*, *BasicGain*
