@@ -104,7 +104,7 @@ Go through the following steps to ensure your PC has the correct software before
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see red LED lights indicating the Tympan is charging
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Red-LED.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Red-LED-5_2020.PNG" width="70%"/></div></b>
 
 - Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
