@@ -108,7 +108,7 @@ Go through the following steps to ensure your PC has the correct software before
 
 - Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On-5_2020.PNG" width="70%"/></div></b>
 
 ### Select COM port
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
