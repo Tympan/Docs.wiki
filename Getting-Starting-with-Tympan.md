@@ -13,7 +13,7 @@
 ------------------------------
 ------------------------------
 # What's in the Box?
-<div align="left" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box2.jpg" width="40%"/></div>
+<div align="left" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box-5_2020.jpg" width="40%"/></div>
 
 ### You should have received:
 - A 3D printed case which encloses
