@@ -13,7 +13,7 @@
 ------------------------------
 ------------------------------
 # What's in the Box?
-<div align="left" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box-5_2020.png" width="40%"/></div>
+<div align="left" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box-6_2020.png" width="40%"/></div>
 
 ### You should have received:
 - A 3D printed case which encloses
@@ -23,7 +23,7 @@
 - Rechargeable Li-ion battery included on Audio Board
 
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/WITB-5_2020.PNG" width="60%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/WITB-6_2020.PNG" width="60%"/></div>
 
 
 ### Additional items you will need:
@@ -104,11 +104,11 @@ Go through the following steps to ensure your PC has the correct software before
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see red LED lights indicating the Tympan is charging
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Red-LED-5_2020.PNG" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Red-LED-6_2020.PNG" width="70%"/></div></b>
 
 - Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On-5_2020.PNG" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On-6_2020.PNG" width="70%"/></div></b>
 
 ### Select COM port
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
@@ -134,7 +134,7 @@ This program is a basic input (microphone) to output (headphones) program and do
 
 <b>- Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the  audio as it passes through from microphone to earphone.</b>
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack-5_2020.PNG" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack-6_2020.PNG" width="70%"/></div>
 
 
 - The program is now loaded on the the Tympan and you can unplug the USB and walk around, hearing things in your environment differently than before
@@ -146,7 +146,7 @@ This is also a basic input and output program, but one that does apply gain.
 
 **WARNING NOTE: Before putting on headphones with this program make sure the *Gain* is turned all the way down, by turning the *Blue Knob* all the way to the left, then slowly increase the Gain to a comfortable setting.**
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Volume-5_2020.PNG" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Volume-6_2020.PNG" width="70%"/></div>
 
 
 - Under *File* menu, select *Examples*, *Tympan Library*, *Basic*, *BasicGain*
