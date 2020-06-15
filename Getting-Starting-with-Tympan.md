@@ -46,23 +46,23 @@ Go through the following steps to ensure your PC has the correct software before
 
 - Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
 
-<b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/ArduinoDL.png)</b>
+<b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/ArduinoDL_6_2020.PNG)</b>
 
 - Open the Arduino after install to fully initialize then close it before the next step
 
 <p align="center">
-    <img src="https://github.com/Tympan/Docs/blob/master/Images/Arduino.png" alt="Arduino-DownLoad">
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Arduino_6_2020.PNG" alt="Arduino-DownLoad">
 </p>
 
 <b><b>
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy1.png" width="50%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy1_6_2020.PNG" width="50%"/></div></b>
 
 - You will be asked to choose libraries to install and can select them "All", "None" or choose individually. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy.png" width="50%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy_6_2020.PNG" width="50%"/></div></b>
 
 
 - If you prefer not to install all the libraries, it is recommended you start with at least **Audio, Bounce2, FreqCount, FreqMeasure, i2c_t3, SerialFlash, Snooze, and SPIFlash.**
@@ -94,11 +94,11 @@ Go through the following steps to ensure your PC has the correct software before
 - Re-open the Arduino IDE
 - Under *Tools* menu, choose *Board* and select *Teensy 3.6*
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy-3.6.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy-3.6_6_2020.PNG" width="70%"/></div></b>
 
 - Under *Tools* menu, choose *USB Type* and select *Serial + MIDI + Audio*
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USBType.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USBType-6_2020.PNG" width="70%"/></div></b>
 
 
 ### Connect Tympan to PC
@@ -129,7 +129,7 @@ This program is a basic input (microphone) to output (headphones) program and do
 - Highlight the *Tympan Library* and select *Basic* then *AudioPassThru*
 - **Compile** or **Upload** the program by select the right facing arrow
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Compile.png" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Compile.PNG" width="70%"/></div>
 
 
 <b>- Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the  audio as it passes through from microphone to earphone.</b>
