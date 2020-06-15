@@ -113,7 +113,7 @@ Go through the following steps to ensure your PC has the correct software before
 ### Select COM port
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort_6-2020.PNG" width="70%"/></div></b>
 
 NOTE: if you already had the Tympan plugged in, prior to starting this section, you may need to power cycle the unit
 
