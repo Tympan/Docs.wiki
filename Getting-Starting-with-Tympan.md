@@ -75,7 +75,7 @@ Go through the following steps to ensure your PC has the correct software before
 ![Github1](https://github.com/Tympan/Docs/blob/master/Images/Github1.png)
 
 	
-- If you are not familiar with Github, select *Clone or download* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries\Tympan_Library`
+- If you are not familiar with Github, select *Clone or download* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries`
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png" width="70%"/></div></b>
 
