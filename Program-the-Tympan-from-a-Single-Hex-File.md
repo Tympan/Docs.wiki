@@ -44,15 +44,22 @@ You should see the following sequence appear in quick succession.
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_InProcess.png" height=200/>
 
 
-7. If you don’t see the teensy window change, then you’ll need to open up the enclosure and press the white Program Button (with the Tympan on and connected via USB).
+8. If you don’t see the teensy window change, then you’ll need to open up the enclosure.  Reattach the USB cable, turn the Tympan back on, then press the white Program Button.
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgramButton.png" height=200/>
+
+<br><br>
 
 
 ## Exporting a Hex File from the Arduino IDE
-1. Open the Arduino IDE.  (If it is not installed, then follow the instructions from _[Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan)_.
+1. Open the Arduino IDE.  (If it is not installed, then follow the instructions from _[Getting Started with Tympan])(https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan)_.
 
-2. Open the Arduino sketch you want to compile.  (If the sketch is a read-only example, then you will need to save it to a different folder.)
+2. Open the Arduino sketch you want to compile (_File_->_Open_).  (If the sketch is a read-only example, then you will need to save it to a different folder.)
 
 3. Export a hex file by selecting _Sketch_->_Export compiled Binary_
 
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ExportCompiledBinary.png" height=200/>
 
-3. 
+4. The hex file will be saved inside your sketch folder.  To open your sketch folder, select _Sketch_->_Show Sketch Folder_:
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ShowSketchFolder.png" height=200/>
