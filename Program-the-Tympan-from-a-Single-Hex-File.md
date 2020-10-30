@@ -10,7 +10,10 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 ------------------------------
 
 ## Uploading a Hex File to the Tympan
-1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.hex](https://github.com/Tympan/Tympan_Library/blob/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.hex)
+1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.hex]
+* **NOTE**: The hex file must match the Tympan version you are using.
+
+(https://github.com/Tympan/Tympan_Library/blob/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.hex)
 
 2. Download and install [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  If you've programmed the Tympan before, then it should be already installed.  There are options for Windows, Mac, and Linux.  It is fine to select all the default options.
 
@@ -56,10 +59,14 @@ You should see the following sequence appear in quick succession.
 
 2. Open the Arduino sketch you want to compile (_File_->_Open_).  (If the sketch is a read-only example, then you will need to save it to a different folder.)
 
-3. Export a hex file by selecting _Sketch_->_Export compiled Binary_
+3. If you are using a Tympan, Rev-D, select the Teensy 3.6 Board: 
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_Select_Teensy.PNG" width="60%"/>
+
+4. Export a hex file by selecting _Sketch_->_Export compiled Binary_
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ExportCompiledBinary.png" width="30%"/>
 
-4. The hex file will be saved inside your sketch folder.  To open your sketch folder, select _Sketch_->_Show Sketch Folder_:
+5. The hex file will be saved inside your sketch folder.  To open your sketch folder, select _Sketch_->_Show Sketch Folder_:
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ShowSketchFolder.png" width="55%"/>
