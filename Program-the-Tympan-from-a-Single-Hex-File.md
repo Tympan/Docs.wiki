@@ -1,6 +1,6 @@
 When you program the Tympan using the Arduino IDE, it compiles the code into a hex file, then uploads it using the Teensy Loader app. That same hex file can be shared with others who can program their Tympan without installing the Arduino IDE or worrying whether they have the correct libraries installed.  All that is required is the Teensy Loader app.
 
-<img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgrammingWorkflow.png" width="70%"/>
+<img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgrammingWorkflow.png" width="85%"/>
 
 * ### [Uploading a Hex File to the Tympan](#Uploading-a-Hex-File-to-the-Tympan)
 * ### [Exporting a Hex File from the Arduino IDE](#Exporting-a-Hex-File-from-the-Arduino-IDE)
@@ -58,8 +58,8 @@ You should see the following sequence appear in quick succession.
 
 3. Export a hex file by selecting _Sketch_->_Export compiled Binary_
 
-    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ExportCompiledBinary.png" width="4%"/>
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ExportCompiledBinary.png" width="30%"/>
 
 4. The hex file will be saved inside your sketch folder.  To open your sketch folder, select _Sketch_->_Show Sketch Folder_:
 
-    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ShowSketchFolder.png" width="65%"/>
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ShowSketchFolder.png" width="55%"/>
