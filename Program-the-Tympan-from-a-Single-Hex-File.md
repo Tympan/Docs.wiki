@@ -1,0 +1,58 @@
+When you program the Tympan using the Arduino IDE, it compiles the code into a hex file, then uploads it using the Teensy Loader app. That same hex file can be shared with others who can program their Tympan without installing the Arduino IDE or worrying whether they have the correct libraries installed.  All that is required is the Teensy Loader app.
+
+<img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgrammingWorkflow.png" height=250/>
+
+* ### [Uploading a Hex File to the Tympan](#Uploading-a-Hex-File-to-the-Tympan)
+* ### [Exporting a Hex File from the Arduino IDE](#Exporting-a-Hex-File-from-the-Arduino-IDE)
+
+
+------------------------------
+------------------------------
+
+## Uploading a Hex File to the Tympan
+1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.hex](https://github.com/Tympan/Tympan_Library/blob/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.hex)
+
+2. Download and install [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  If you've programmed the Tympan before, then it should be already installed.  There are options for Windows, Mac, and Linux.  It is fine to select all the default options.
+
+3. Locate the two applications we will use: **_teensy.exe_** and **_teensy_reboot.exe_**.
+- On Windows, open `C:\Program Files (x86)\Arduino\hardware\tools\`
+
+     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyFolder_Win10.png" height=350/>
+   <br><br>
+
+- On Mac, open Applications and control-click the Arduino icon.  Then select Show Package Contents.
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyFolder_Mac-01.png" height=300/> <br><br>
+
+    Under `Java/hardware/tools/`, locate the two executables: `teensy.exe` and `teensy_reboot.exe`.
+ 
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyFolder_Mac-02.png" height=250/> <br><br>
+
+4. Connect the Tympan's USB port to your computer and turn it on.  
+5. Start the teensy.exe app.  Click the "Auto" button, if it is not enabled.
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader.png" height=200/>
+
+
+5. Open the hex file you want to upload: Select _File_->_Open HEX File_
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_SelectHexFile.png" height=200/>
+
+6. Run _teensy_reboot.exe_. 
+You should see the following sequence appear in quick succession.
+
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_InProcess.png" height=200/>
+
+
+7. If you don’t see the teensy window change, then you’ll need to open up the enclosure and press the white Program Button (with the Tympan on and connected via USB).
+
+
+## Exporting a Hex File from the Arduino IDE
+1. Open the Arduino IDE.  (If it is not installed, then follow the instructions from _[Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan)_.
+
+2. Open the Arduino sketch you want to compile.  (If the sketch is a read-only example, then you will need to save it to a different folder.)
+
+3. Export a hex file by selecting _Sketch_->_Export compiled Binary_
+
+
+3. 
