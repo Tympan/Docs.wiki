@@ -31,14 +31,14 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 4. Connect the Tympan's USB port to your computer and turn it on.  
 5. Start the teensy.exe app.  Click the "Auto" button, if it is not enabled.
 
-    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader.png" height=200/>
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader.png" height=180/>
 
 
-5. Open the hex file you want to upload: Select _File_->_Open HEX File_.  You should see the file listed as the bottom of the _Teensy Loader_.
+6. Open the hex file you want to upload: Select _File_->_Open HEX File_.  You should see the file listed as the bottom of the _Teensy Loader_.
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_SelectHexFile.png" height=200/>
 
-6. Run _teensy_reboot.exe_. 
+7. Run _teensy_reboot.exe_. 
 You should see the following sequence appear in quick succession.
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_InProcess.png" height=200/>
