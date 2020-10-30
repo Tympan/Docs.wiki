@@ -34,7 +34,7 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader.png" height=200/>
 
 
-5. Open the hex file you want to upload: Select _File_->_Open HEX File_
+5. Open the hex file you want to upload: Select _File_->_Open HEX File_.  You should see the file listed as the bottom of the _Teensy Loader_.
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyLoader_SelectHexFile.png" height=200/>
 
