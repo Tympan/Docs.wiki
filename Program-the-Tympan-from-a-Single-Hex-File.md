@@ -52,7 +52,7 @@ You should see the following sequence appear in quick succession.
 
 
 ## Exporting a Hex File from the Arduino IDE
-1. Open the Arduino IDE.  (If it is not installed, then follow the instructions from [Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan).
+1. Open the Arduino IDE.  (If it is not installed, then follow the instructions from [Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan)).
 
 2. Open the Arduino sketch you want to compile (_File_->_Open_).  (If the sketch is a read-only example, then you will need to save it to a different folder.)
 
