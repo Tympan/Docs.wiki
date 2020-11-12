@@ -11,8 +11,8 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 ------------------------------
 
 ## Uploading a Hex File to the Tympan
-1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.TEENSY36.hex](https://raw.githubusercontent.com/Tympan/Tympan_Library/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.TEENSY36.hex)
-* **NOTE**: The hex file must match the Teensy version that your Tympan uses.  Remember that when downloading individual files from the GitHub Website, you'll need to click the "Raw" button first, then right-click and "Save as..."
+1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.TEENSY36.hex](https://raw.githubusercontent.com/Tympan/Tympan_Library/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.TEENSY36.hex). To download, right-click then "Save as..."
+* **NOTE**: The hex file must match the Teensy version that your Tympan uses.  
 
 2. Download and install [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  If you've programmed the Tympan before, then it should be already installed.  There are options for Windows, Mac, and Linux.  It is fine to select all the default options.
 
