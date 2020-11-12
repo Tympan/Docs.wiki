@@ -1,3 +1,4 @@
+### What does a Hex file do?
 When you program the Tympan using the Arduino IDE, it compiles the code into a hex file, then uploads it using the Teensy Loader app. That same hex file can be shared with others who can program their Tympan without installing the Arduino IDE or worrying whether they have the correct libraries installed.  All that is required is the Teensy Loader app.
 
 <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgrammingWorkflow.png" width="85%"/>
@@ -10,9 +11,8 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 ------------------------------
 
 ## Uploading a Hex File to the Tympan
-1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.TEENSY36.hex](https://github.com/Tympan/Tympan_Library/blob/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.TEENSY36.hex)
-* **NOTE**: The hex file must match the Tympan version you are using.
-
+1. Locate a hex file that you want to upload, such as the example: [AudioPassThru.ino.TEENSY36.hex](https://raw.githubusercontent.com/Tympan/Tympan_Library/master/examples/01-Basic/AudioPassThru/AudioPassThru.ino.TEENSY36.hex)
+* **NOTE**: The hex file must match the Teensy version that your Tympan uses.  Remember that when downloading individual files from the GitHub Website, you'll need to click the "Raw" button first, then right-click and "Save as..."
 
 2. Download and install [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  If you've programmed the Tympan before, then it should be already installed.  There are options for Windows, Mac, and Linux.  It is fine to select all the default options.
 
