@@ -33,3 +33,43 @@ char jsonConfig[] = "JSON={"
 
 
 # Built-In Pages
+
+The TympanRemote App has a number of pre-defined pages can that can be invoked with a line such as: 
+
+```
+"'prescription':{'type':'BoysTown','pages':['serialMonitor','multiband','broadband','afc','plot']}"
+```
+
+as in the full code below:
+
+```
+char jsonConfig[] = "JSON={"
+    "'pages':["
+       "{'title':'Audio Processing','cards':["
+        "{'name':'Highpass Cutoff (Hz)','buttons':[{'label': 'Lower', 'width':'4', 'cmd': 'F'},{'label': '', 'width':'4', 'id':'hp_Hz'},{'label': 'Higher', 'width':'4', 'cmd': 'f'}]},"
+        "{'name':'Linear Gain (dB)',     'buttons':[{'label': 'Lower', 'cmd' :'A', 'width':'4'},{'label': '', 'width':'4', 'id':'V_linGain'},{'label': 'Higher', 'cmd': 'a', 'width':'4'}]},"
+        "{'name':'Compressor Settings','buttons':[{'label':'Screen To the Right'}]}"  //don't have a trailing comma on this last one
+      "]},"      
+      "{'title':'WDRC Settings','cards':["
+        "{'name':'Comp Knee (dB SPL)',    'buttons':[{'label': 'Lower', 'cmd' :'Z', 'width':'4'},{'label': '', 'width':'4', 'id':'V_compKnee'},{'label': 'Higher', 'cmd': 'z', 'width':'4'}]},"
+        "{'name':'Compression Ratio',     'buttons':[{'label': 'Lower', 'cmd' :'V', 'width':'4'},{'label': '', 'width':'4', 'id':'V_compRatio'},{'label': 'Higher', 'cmd': 'v', 'width':'4'}]},"
+        "{'name':'Limiter Knee (dB SPL)', 'buttons':[{'label': 'Lower', 'cmd' :'L', 'width':'4'},{'label': '', 'width':'4', 'id':'V_limKnee'},{'label': 'Higher', 'cmd': 'l', 'width':'4'}]},"//no trailing comma on last one
+        "{'name':'System Settings','buttons':[{'label':'Screen To the Right'}]}"  //don't have a trailing comma on this last one
+      "]},"      
+      "{'title':'System Settings','cards':["
+        "{'name':'Record to SD Card','buttons':[{'label':'Start', 'cmd':'r', 'id':'recordStart'},{'label':'Stop', 'cmd':'s'}]},"
+        "{'name':'CPU Reporting',    'buttons':[{'label':'Start', 'cmd':'c', 'id':'cpuStart'}   ,{'label':'Stop', 'cmd':'C'}]}" //don't have a trailing comma on this last one
+      "]}"   //don't have a trailing comma on this last one.                         
+    "],"  //added a comma because it is no longer the last item in the JSON
+    "'prescription':{'type':'BoysTown','pages':['serialMonitor','multiband','broadband','afc','plot']}" //added this
+  "}";
+  myTympan.println(jsonConfig);
+```
+
+The different built-in pages that can be invoked are:
+
+* multiband: Predefined table input and table display for BTNRH multiband WDRC
+* broadband: Predefined table input and table display for BTNRH broadband WDRC
+* afc: Predefined table input and table display for BTNRH adaptive feedback cancellation
+* serialMonitor: Display all text being received by the TympanRemote App
+* serialPlotter: Graphical display for plotting comma-delimitted values where the line starts with 'P'
