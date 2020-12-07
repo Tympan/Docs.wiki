@@ -72,4 +72,7 @@ The different built-in pages that can be invoked are:
 * broadband: Predefined table input and table display for BTNRH broadband WDRC
 * afc: Predefined table input and table display for BTNRH adaptive feedback cancellation
 * serialMonitor: Display all text being received by the TympanRemote App
-* serialPlotter: Graphical display for plotting comma-delimitted values where the line starts with 'P'
+* serialPlotter: Graphical display for plotting comma-delimited values, like the Arduino IDE's SerialPlotter
+    * The TympanRemote App will send a ']' to the Tympan to ask for data to start
+    * All data should start with 'P', have comma separated values, and end in a new line (?) character (such as via println())
+    * The TympanRemote App will send a '}' to the Tympan to ask for data to stop
