@@ -6,7 +6,7 @@ The TympanRemote app is available for free on the Android Play Store ([here](htt
 
 The primary way to generate your own buttons and text on the mobile device is to create user-defined pages.  You can create as many or as few pages as you would like.  Each page can have groups of text or buttons.  Within each group are the individual text or buttons.  Once the buttons are defined by your program running on the Tympan, the buttons can send commands back to the Tympan.  Furthermore, even after you've created the buttons and text elements, your program on the Tympan can also update the state of the buttons and text elements.  
 
-When the TympanRemote App first connects over Bluetooth to the Tympan, it sends the letter "J" as a command to the Tympan.  Upon receiving this "J", hour Tympan program should reply with a JSON object that defines the graphical user interface (GUI) that the TympanRemote App should display.  Here is an example:
+When the TympanRemote App first connects over Bluetooth to the Tympan, it sends the letter "J" as a command to the Tympan.  Upon receiving this "J", our Tympan program should reply with a JSON object that defines the graphical user interface (GUI) that the TympanRemote App should display.  Here is an example:
 
 ```
 char jsonConfig[] = "JSON={"
