@@ -3,9 +3,8 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 
 <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_ProgrammingWorkflow.png" width="85%"/>
 
-* ### [Uploading a Hex File to the Tympan](#Uploading-a-Hex-File-to-the-Tympan)
-* ### [Exporting a Hex File from the Arduino IDE](#Exporting-a-Hex-File-from-the-Arduino-IDE)
-
+* ### [Uploading a Hex File to the Tympan](#Uploading-a-Hex-File-to-the-Tympan-1)
+* ### [Exporting a Hex File from the Arduino IDE](#Exporting-a-Hex-File-from-the-Arduino-IDE-1)
 
 ------------------------------
 ------------------------------
