@@ -12,9 +12,9 @@ This page will walk through the steps for installing and using GitHub Desktop on
 
 # Move Current Tympan_Libary
 
-If you have not yet installed the Tympan Library from GitHub, you can skip this step.
+If you have not yet downloaded and installed the Tympan_Library from GitHub, you can skip this step.
 
-- Locate the Tympan Library Folder in your documents. It will most likely be in a file path similar to: `C:\Users\amv\Documents\Arduino\libraries`.
+- Locate the Tympan_Library Folder in your documents. It will most likely be in a file path similar to: `C:\Users\amv\Documents\Arduino\libraries`.
 - Move or delete this file. You will be re-installing it using the GitHub Desktop
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Tymp-lib-delete.png" width="100%"/></div></b>
@@ -51,23 +51,23 @@ By cloning a repository, you have access to all of the material normally stored 
 
 ## Location of the Repository
 
-You can find the location of the repository at the [Tympan Library](https://github.com/Tympan/Tympan_Library) page on GitHub
+You can find the location of the repository at the [Tympan_Library](https://github.com/Tympan/Tympan_Library) page on GitHub
 
 - Select **Clone or download** and a pop down with web URL will appear. Simply copy and paste this URL into the *Repository URL* field on the GitHub desktop. 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/url.png" width="100%"/></div></b>
 
 ## File Path Location
-> **NOTE: It is important to choose the same file path the Tympan_library was previously located, in the Arduino folder. This is where the Arduino will look for the file.**
+> **NOTE: It is important to choose the same file path the Tympan_Library was previously located, in the Arduino folder. This is where the Arduino will look for the file.**
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/clone2.png" width="100%"/></div></b>
 
 
-- Select **Clone** and the Tympan_library should now be part of your GitHub Desktop. Select the **History** tab to see the latest efforts and commits in the library.
+- Select **Clone** and the Tympan_Library should now be part of your GitHub Desktop. Select the **History** tab to see the latest efforts and commits in the library.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tympan-lib.png" width="100%"/></div></b> 
 
-- Return to the original location of the Tympan-library folder to make sure it is there as expected. Open the folder and notice the new *.git* files that indicate it's pairing with the GitHub desktop. 
+- Return to the original location of the Tympan_Library folder to make sure it is there as expected. Open the folder and notice the new *.git* files that indicate it's pairing with the GitHub desktop. 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tymp-lib-git.png" width="100%"/></div></b>
 
