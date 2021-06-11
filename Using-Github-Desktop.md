@@ -10,7 +10,7 @@ This page will walk through the steps for installing and using GitHub Desktop on
 
 
 
-# Move Current Tympan_Libary
+# Move Current Tympan_Library
 
 If you have not yet downloaded and installed the Tympan_Library from GitHub, you can skip this step.
 
