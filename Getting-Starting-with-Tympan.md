@@ -46,23 +46,23 @@ Go through the following steps to ensure your PC has the correct software before
 
 - Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
 
-<b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/ArduinoDL_6_2020.PNG)</b>
+<b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/Arduino_1.8.15DL.PNG)</b>
 
 - Open the Arduino after install to fully initialize then close it before the next step
 
 <p align="center">
-    <img src="https://github.com/Tympan/Docs/blob/master/Images/Arduino_6_2020.PNG" alt="Arduino-DownLoad">
+    <img src="https://github.com/Tympan/Docs/blob/master/Images/Arduino_7_2021.PNG" alt="Arduino-DownLoad">
 </p>
 
 <b><b>
 - Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy1_6_2020.PNG" width="50%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensyduino_1.54_7_2021.PNG" width="50%"/></div></b>
 
 - You will be asked to choose libraries to install and can select them "All", "None" or choose individually. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy_6_2020.PNG" width="50%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensyduino_libraries_7_2021.PNG" width="50%"/></div></b>
 
 
 - If you prefer not to install all the libraries, it is recommended you start with at least **Audio, Bounce2, FreqCount, FreqMeasure, i2c_t3, SerialFlash, Snooze, and SPIFlash.**
@@ -80,7 +80,7 @@ Go through the following steps to ensure your PC has the correct software before
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png" width="70%"/></div></b>
 
 - Under Windows, Arduino stores all the add-on libraries within the My Documents folder.
-- For some reason, Arduino changes the name of the file by appending the word "master". Rename the file by deleting the word "master" as shown below. 
+- Github changes the name of the file by appending the word "master". Rename the file by deleting "-master" as shown below. 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Master.png" width="70%"/></div></b>
 
@@ -92,13 +92,13 @@ Go through the following steps to ensure your PC has the correct software before
 
 ### Set up the Arduino IDE
 - Re-open the Arduino IDE
-- Under *Tools* menu, choose *Board* and select *Teensy 3.6*
+- Under *Tools* menu, choose *Board* and select *Teensy 4.1* (select *Teensy 3.6* for RevD)
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy-3.6_6_2020.PNG" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy_4.1_7_2021.PNG" width="70%"/></div></b>
 
 - Under *Tools* menu, choose *USB Type* and select *Serial + MIDI + Audio*
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USBType-6_2020.PNG" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USB_Type_7_2021.PNG" width="70%"/></div></b>
 
 
 ### Connect Tympan to PC
