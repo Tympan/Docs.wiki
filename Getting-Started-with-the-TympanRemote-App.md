@@ -1,0 +1,32 @@
+The TympanRemote App allows you to control your Tympan from your mobile device!
+
+* Before you can use the TympanRemote App, you first need to download the app from the [Android Play Store](https://play.google.com/store/apps/details?id=com.creare.tympanRemote&hl=en).
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_Play_Store.jpg" width="40%"/></div></b>
+
+* After the app is installed, launch the app.
+
+* Your Tympan needs to be loaded with a sketch that creates a BLE connection in order to show up in the TympanRemote App. We will be using the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/tree/master/examples/06-AppTutorial/01-BasicGain_wApp) example from the Tympan library. Compile the BasicGain_wApp sketch on to your Tymapn. For more information on how to load a sketch, please visit our [Getting Started](https://github.com/Tympan/Docs/wiki/Getting-Starting-with-Tympan#getting-started-with-tympan) docs. 
+
+* In the TympanRemote App, you will see the following under the Settings tab:
+
+    * **Scan for Devices button** - allows the app to look for available BLE connections
+    * **Show serial monitor toggle** - allows the user to toggle on and off the serial monitor as a page in the GUI
+    * **Show logs in footer toggle** - allows the user to toggle on and off the logs that appear on the bottom part of the screen
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_Settings.jpg" width="40%"/></div></b>
+
+* Select **Scan for Devices** and select your Tympan's serial number.
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_devices.jpg" width="40%"/></div></b>
+
+* The app will communicate if the Tympan was paired successfully.
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connected.jpg" width="40%"/></div></b>
+
+* Open the GUI by selecting the up and down arrows on the bottom of the page. On this page you should see the following:
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BasicGain_wApp_GUI.jpg" width="40%"/></div></b>
+
+* The current gain applied on your Tympan is shown in the white box. You can control the gain on your Tympan by selecting the increase or decrease buttons. Try it out!
+
