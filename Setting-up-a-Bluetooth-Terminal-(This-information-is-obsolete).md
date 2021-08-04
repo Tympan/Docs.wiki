@@ -1,3 +1,5 @@
+See [Getting Started with TympanRemote App](https://github.com/Tympan/Docs/wiki/Getting-Started-with-TympanRemote-App) for relevant information on Connecting via Bluetooth.
+
 This documentation works through the steps to set up a Bluetooth Terminal on an Android device. A Nexus 9, Android version 6.0 was used in this tutorial. Modify steps as needed for other devices.
 
 1. [Select and install the Bluetooth Terminal app](#select-the-bluetooth-terminal)
