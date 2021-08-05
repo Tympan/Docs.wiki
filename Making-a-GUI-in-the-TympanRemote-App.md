@@ -6,7 +6,7 @@ The TympanRemote app is available for free on the [Android Play Store](https://p
 
 We have a new, easier way to add a GUI to your programs! A GUI layout for the TympanRemote App is composed of three types of widgets: pages, cards (a grouping of buttons), and buttons. 
 
-If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making your own GUI. First you will need to define the GUI by using pages, cards, and buttons. 
+If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making your own GUI. First, you will need to define the GUI by using pages, cards, and buttons, like this example:
 
 ```
 //define the GUI for the App
@@ -35,8 +35,46 @@ void createTympanRemoteLayout(void) {
 }
 ```
 
+Next, you need to send this information from the Tympan to the App. See how it's done in the BasicGain_wApp example:
 
+```
+// Print the layout for the Tympan Remote app, in a JSON-ish string
+// (single quotes are used here, whereas JSON spec requires double quotes.  The app converts ' to " before parsing the JSON string).
+// Please don't put commas or colons in your ID strings!
+void printTympanRemoteLayout(void) {
+  if (myGUI.get_nPages() < 1) createTympanRemoteLayout();  //create the GUI, if it hasn't already been created
+  Serial.println(myGUI.asString());
+  ble.sendMessage(myGUI.asString());
+  setButtonText("gainIndicator", String(digital_gain_dB));
+}
+```
 
+Finally, you need a way for the Tympan to respond to the commands sent by the App. This is accomplished with a switchyard: 
+
+```
+//respond to serial commands
+void respondToByte(char c) {
+  Serial.print("Received character "); Serial.println(c);
+  
+  switch (c) {
+    case 'J': case 'j':
+      printTympanRemoteLayout();
+      break;
+    case 'k':
+      changeGain(3.0);
+      printGainLevels();
+      setButtonText("gainIndicator", String(digital_gain_dB));
+      break;
+    case 'K':
+      changeGain(-3.0);
+      printGainLevels();
+      setButtonText("gainIndicator", String(digital_gain_dB));
+      break;
+  }
+}
+```
+
+To add more than one page to your GUI or to add more than one button to a card, see the [TrebleBoost_wApp]() example sketch.
 
 ## Creating a GUI Using Dated Methods (Obsolete)
 
