@@ -4,11 +4,45 @@ The TympanRemote app is available for free on the [Android Play Store](https://p
 
 # Making a GUI in the TympanRemote App
 
-We have a new, easier way to add a GUI to your programs! The instructions below show you the old way of creating a GUI - this is still valid. New instructions will be coming soon.
+We have a new, easier way to add a GUI to your programs! A GUI layout for the TympanRemote App is composed of three types of widgets: pages, cards (a grouping of buttons), and buttons. 
 
-If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making a GUI the new way. Hint: look for the two functions `createTympanRemoteLayout()` and `printTympanRemoteLayout()`. 
+If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making your own GUI. First you will need to define the GUI by using pages, cards, and buttons. 
 
-## User-Defined Pages
+```
+//define the GUI for the App
+void createTympanRemoteLayout(void) {
+  
+  // Create some temporary variables
+  TR_Page *page_h;  //dummy handle for a page
+  TR_Card *card_h;  //dummy handle for a card
+
+  //Add first page to GUI
+  page_h = myGUI.addPage("Basic Gain Demo");
+      //Add a card under the first page
+      card_h = page_h->addCard("Change Loudness");
+          //Add a "-" digital gain button with the Label("-"); Command("K"); Internal ID ("minusButton"); and width (4)
+          card_h->addButton("-","K","minusButton",4);  //displayed string, command, button ID, button width (out of 12)
+
+          //Add an indicator that's a button with no command:  Label (value of the digital gain); Command (""); Internal ID ("gain indicator"); width (4).
+          card_h->addButton("","","gainIndicator",4);  //displayed string (blank for now), command (blank), button ID, button width (out of 12)
+  
+          //Add a "+" digital gain button with the Label("+"); Command("K"); Internal ID ("minusButton"); and width (4)
+          card_h->addButton("+","k","plusButton",4);   //displayed string, command, button ID, button width (out of 12)
+        
+  //add some pre-defined pages to the GUI
+  myGUI.addPredefinedPage("serialMonitor");
+  //myGUI.addPredefinedPage("serialPlotter");
+}
+```
+
+
+
+
+## Creating a GUI Using Dated Methods (Obsolete)
+
+The information below illustrates the old way of creating a GUI in the TympanRemote App. This method is still valid, it's just more complicated having to deal with a JSON-ish string.
+
+### User-Defined Pages
 
 The primary way to generate your own buttons and text on the mobile device is to create user-defined pages.  You can create as many or as few pages as you would like.  Each page can have groups of text or buttons.  Within each group are the individual text or buttons.  Once the buttons are defined by your program running on the Tympan, the buttons can send commands back to the Tympan.  Furthermore, even after you've created the buttons and text elements, your program on the Tympan can also update the state of the buttons and text elements.  
 
