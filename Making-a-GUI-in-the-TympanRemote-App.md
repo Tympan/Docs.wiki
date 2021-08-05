@@ -74,7 +74,7 @@ void respondToByte(char c) {
 }
 ```
 
-To add more than one page to your GUI or to add more than one button to a card, see the [TrebleBoost_wApp]() example sketch.
+To add more than one page to your GUI or to add more than one button to a card, see the [TrebleBoost_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/TrebleBoost_wApp/TrebleBoost_wApp.ino) example sketch.
 
 ## Creating a GUI Using Dated Methods (Obsolete)
 
