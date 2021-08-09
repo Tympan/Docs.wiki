@@ -1,6 +1,6 @@
 The TympanRemote App is unique because it allows you, the programmer of the Tympan, to create a graphical interface on the mobile device.  You program the Tympan and your code on the Tympan tells the mobile device what to display.  You do not need to know how to program for Android or iOS, you just need to know how to program for the Tympan (ie, Arduino).  Magic!
 
-The TympanRemote app is available for free on the [Android Play Store](https://play.google.com/store/apps/details?id=com.creare.tympanRemote&hl=en) or the Apple App Store (not yet available).
+The TympanRemote app is available for free on the [Android Play Store](https://play.google.com/store/apps/details?id=com.creare.tympanRemote&hl=en) or the [Apple App Store](https://apps.apple.com/us/app/tympan-remote/id1476570878#?platform=ipad).
 
 # Making a GUI in the TympanRemote App
 
