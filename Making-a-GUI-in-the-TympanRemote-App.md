@@ -76,12 +76,12 @@ void respondToByte(char c) {
 
 To add more than one page to your GUI or to add more than one card to a page, see the [TrebleBoost_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/TrebleBoost_wApp/TrebleBoost_wApp.ino) example sketch. The TrebleBoost_wApp GUI looks like:
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page1.jpg" width="40%"/></div></b>
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page2.jpg" width="40%"/></div></b>
+<p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page1.jpg" width="40%"/></div>
+<align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page2.jpg" width="40%"/></div>
 
 To add built-in GUI elements, like for the compression algorithm (WDRC), check out the [TrebleBoost_wComp_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/TrebleBoost_wComp_wApp/TrebleBoost_wComp_wApp.ino) example sketch. The built-in WDRC GUI looks like:
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wComp_wApp_GUI_Page2.jpg" width="40%"/></div></b>
+<p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wComp_wApp_GUI_Page1.jpg" width="40%"/></div><align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wComp_wApp_GUI_Page2.jpg" width="40%"/></div>
 
 This is the GUI that controls the Left Compressor. You would also add a built-in page for the right compressor. The GUI contains additional controls for setting the Compressor Knee, Compressor Ratio, and Limitter Knee (cut off in image). 
 
