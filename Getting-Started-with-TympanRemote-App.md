@@ -22,7 +22,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 * After the app is installed, launch the app.
 
-* Your Tympan needs to be loaded with a sketch that creates a BLE connection in order to show up in the TympanRemote App. We will be using the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/tree/master/examples/06-AppTutorial/01-BasicGain_wApp) example from the Tympan library. Compile the BasicGain_wApp sketch on to your Tymapn. For more information on how to load a sketch, please visit our [Getting Started](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan#getting-started-with-tympan) docs. 
+* Your Tympan needs to be loaded with a sketch that creates a BLE connection in order to show up in the TympanRemote App. We will be using the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/tree/main/examples/06-AppTutorial/01-BasicGain_wApp) example from the Tympan library. Compile the BasicGain_wApp sketch on to your Tympan. For more information on how to load a sketch, please visit our [Getting Started](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan#getting-started-with-tympan) docs. 
 
 * In the TympanRemote App, you will see the following under the Settings tab:
 
