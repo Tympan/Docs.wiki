@@ -6,7 +6,7 @@ The TympanRemote app is available for free on the [Android Play Store](https://p
 
 We have a new, easier way to add a GUI to your programs! A GUI layout for the TympanRemote App is composed of three types of widgets: pages, cards (a grouping of buttons), and buttons. 
 
-If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making your own GUI. First, you will need to define the GUI by using pages, cards, and buttons, like this example:
+If you are feeling adventurous, take a look at the [BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) example sketch and try making your own GUI. First, you will need to define the GUI by using pages, cards, and buttons, like this example:
 
 ```
 //define the GUI for the App
@@ -74,7 +74,7 @@ void respondToByte(char c) {
 }
 ```
 
-To add more than one page to your GUI or to add more than one card to a page, see the [TrebleBoost_wApp](https://github.com/Tympan/Tympan_Library/blob/master/examples/06-AppTutorial/TrebleBoost_wApp/TrebleBoost_wApp.ino) example sketch. The TrebleBoost_wApp GUI looks like:
+To add more than one page to your GUI or to add more than one card to a page, see the [TrebleBoost_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/TrebleBoost_wApp/TrebleBoost_wApp.ino) example sketch. The TrebleBoost_wApp GUI looks like:
 
 <p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page1.jpg" width="40%"/></div>
 <align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_TrebleBoost_wApp_GUI_Page2.jpg" width="40%"/></div>
