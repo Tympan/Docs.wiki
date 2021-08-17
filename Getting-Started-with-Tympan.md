@@ -70,19 +70,18 @@ Go through the following steps to ensure your PC has the correct software before
 ### Tympan Library
 
 - Go to the [Tympan Library](https://github.com/Tympan/Tympan_Library "Tympan Library") in Github. 
-- If you are familiar with Github, select *Clone or download* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries\Tympan_Library`
+- If you are familiar with Github, select *Code* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\HGeithner\Documents\Arduino\libraries\Tympan_Library`
 
-![Github1](https://github.com/Tympan/Docs/blob/master/Images/Github1.png)
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Github1.png" width="70%"/></div></b>
 
-	
-- If you are not familiar with Github, select *Clone or download* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\amv\Documents\Arduino\libraries`
+- If you are not familiar with Github, select *Code* and select *Download ZIP*. Extract the file directly to where the Arduino IDE looks for libraries. For example `C:\Users\HGeithner\Documents\Arduino\libraries`
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Extract-Library.png" width="70%"/></div></b>
 
 - Under Windows, Arduino stores all the add-on libraries within the My Documents folder.
-- Github changes the name of the file by appending the word "master". Rename the file by deleting "-master" as shown below. 
+- Github changes the name of the file by appending the word "main". Rename the file by deleting "-main" as shown below. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Master.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Main.PNG" width="70%"/></div></b>
 
 
 [Click this link if you would like more information on Installing an Arduino Library](https://learn.sparkfun.com/tutorials/installing-an-arduino-library "Installing Arduino Library")
