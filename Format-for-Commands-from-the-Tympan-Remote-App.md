@@ -1,6 +1,6 @@
-The Tympan Remote App has buttons.  The buttons are configured to send a "command" whenever they are pressed.  Since you yourself define the buttons that are displayed in the App, you yourself get to define what that "command" is.  A "command" is simply one or more characters.  You have total control over what you do when a character comes in.
+The Tympan Remote App has buttons.  You define those buttons.  You get to define what "command" a button sends back to the Tympan.  In the Tympan code that you write to define those buttons, you get to define what a command looks like and what it means to the Tympan.  The only requirement is that a "command" be one or more characters...preferably printable characters like letters, numbers and punctuation marks.  You have total control over what characters you use, how many characters you use, and what you do when those characters arrive at the Tympan from the App.
 
-But, if you wish to understand how **we** have chosen to use this flexible system, please see the text below.  Remember, though, **you** have the power to do anything you want.
+Since this much freedom is paralyzing, below is a discussion of how **we** have chosen to define our commands. It will help you understand the example programs that we wrote.  It is a good place for you to start, if you need to add your own commands. 
 
 ## Single-Character Commands
 
