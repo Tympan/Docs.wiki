@@ -4,6 +4,7 @@
 * [Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan)
 * [Getting Started with TympanRemote App](https://github.com/Tympan/Docs/wiki/Getting-Started-with-TympanRemote-App)
 * [Making a GUI in TympanRemoteApp](https://github.com/Tympan/Docs/wiki/Making-a-GUI-in-the-TympanRemote-App)
+* [Format for Commands from the Tympan App](https://github.com/Tympan/Docs/wiki/Format-for-Commands-from-the-Tympan-Remote-App)
 * [Program the Tympan from a Single Hex File](https://github.com/Tympan/Docs/wiki/Program-the-Tympan-from-a-Single-Hex-File)
 * [Setting up a Bluetooth Terminal (Obsolete)](https://github.com/Tympan/Docs/wiki/Setting-up-a-Bluetooth-Terminal-(Obsolete))
 * [Using Github Desktop](https://github.com/Tympan/Docs/wiki/Using-Github-Desktop)
