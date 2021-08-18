@@ -83,3 +83,6 @@ Looking at this code, you see a switch yard.  This is where we define the Tympan
 
 For a more complex example, look at the example: [06-AppTutorial/TrebleBoost_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/TrebleBoost_wApp/TrebleBoost_wApp.ino).  It adds more buttons and more single-character commands.  A lower-case 't' will raise the corner frequency of the treble boost.  An upper-case 'T' will lower the corner frequency of the treble boost.  Similiarly, 'c' will enable reporting of the CPU usage and a 'C' will stop the reporting. 
 
+## Following Four-Character Commands
+
+_TBD_
