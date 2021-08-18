@@ -4,7 +4,7 @@ Since this much freedom can be paralyzing, this page discusses how we have chose
 
 ## Single-Character Commands
 
-The simplest, most basic way of having the App send commands to the Tympan is to have a "command" be just a single letter.  See the example, [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino).  In this example, one button sends a lower-case 'k' while another button sends an upper-case 'K'.  When the Tympan receives a 'k', you can see that the Tympan code changes the overall gain by 3.0 dB.  When the Tympan receives a 'K', you can see that the TYmpan code changes the overall gain by -3.0 dB.  Easy!
+The simplest choice is to have a "command" be just a single letter.  See the example, [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino).  In this example, one button sends a lower-case 'k' while another button sends an upper-case 'K'.  When the Tympan receives a 'k', you can see that the Tympan code changes the overall gain by 3.0 dB.  When the Tympan receives a 'K', you can see that the TYmpan code changes the overall gain by -3.0 dB.  Easy!
 
 ## Four-Character Commands
 
