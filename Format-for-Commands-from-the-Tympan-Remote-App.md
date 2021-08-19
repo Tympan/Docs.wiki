@@ -34,18 +34,14 @@ Want more detail of how the system actually generates, receives, and interprets 
 As described earlier, you get to decide what characters are used as commands.  This happens when you define the buttons that you want to appear in the App.  When you create the button, you specify what character(s) the button will send to back to the Tympan when the button is pressed.  As an example, open [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) and scroll down to function `createTympanRemoteLayout()`.  The buttons for the App are defined in this section of code:
 
 ```
-  //Add first page to GUI
-  page_h = myGUI.addPage("Basic Gain Demo");
-      //Add a card under the first page
-      card_h = page_h->addCard("Change Loudness");
-          //Add a "-" digital gain button with the Label("-"); Command("K"); Internal ID ("minusButton"); and width (4)
-          card_h->addButton("-","K","minusButton",4);  //displayed string, command, button ID, button width (out of 12)
+    //Add a "-" digital gain button with the Label("-"); Command("K"); Internal ID ("minusButton"); and width (4)
+    card_h->addButton("-","K","minusButton",4);  //displayed string, command, button ID, button width (out of 12)
 
-          //Add an indicator that's a button with no command:  Label (value of the digital gain); Command (""); Internal ID ("gain indicator"); width (4).
-          card_h->addButton("","","gainIndicator",4);  //displayed string (blank for now), command (blank), button ID, button width (out of 12)
+    //Add an indicator that's a button with no command:  Label (value of the digital gain); Command (""); Internal ID ("gain indicator"); width (4).
+    card_h->addButton("","","gainIndicator",4);  //displayed string (blank for now), command (blank), button ID, button width (out of 12)
   
-          //Add a "+" digital gain button with the Label("+"); Command("K"); Internal ID ("minusButton"); and width (4)
-          card_h->addButton("+","k","plusButton",4);   //displayed string, command, button ID, button width (out of 12)
+    //Add a "+" digital gain button with the Label("+"); Command("K"); Internal ID ("minusButton"); and width (4)
+    card_h->addButton("+","k","plusButton",4);   //displayed string, command, button ID, button width (out of 12)
 ```
 
 Note that it creates three buttons.  One button is created with the command simply being a lower-case `'k'`.  Another button is created with command simply being an upper-case `'K'`.  
