@@ -16,7 +16,7 @@ Knowing that a more complex program could have many compressors, we know that th
 
 Let's interpret this four-character command:
 
-  * **First Character**: Always an underscore `'_'`.  The underscore is our convention indicating that the next three characters should be interpreted together as a single unit.  Without the underscore, the system usually tries to interpret the following characters as single-character commands.  That's not what you want!  If you're doing four-character commands, and you want to follow our convention, start with the underscore.
+  * **First Character**: The first character is always an underscore `'_'`.  The underscore is our convention is a four-character command and not simply a bunch of single-character commands strung together.  If you are intending this to be a four-character command, start with the underscore!
 
   * **Second Character**: In this case, the second character is a `'2'`.  In our convention, the second character is an ID character associated with the specific audio processing class.  In this case, the Tympan doesn't know that the overall message is intended for a WRDC compressor.  But, because of this character, it knows that the message is intended for an instance of an audio class whose ID is "2".  Because of our behind-the-scenes code, the ID characters are automatically created for each instance of each audio class.  So, each instance gets its own unique ID character.  This instance-specific character is the key to ensuring that the command goes to the right place to be interpreted (such as the WDRC compressor code) and not to some other place (such as by the filterbank) that might misinterpret an otherwise-similar command string.
 
