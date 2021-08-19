@@ -29,7 +29,9 @@ If you are not using any of the built-in, pre-written App GUIs, you are unlikely
 
 ## Following the Commands Through the System
 
-Understanding the commands starts with you creating the buttons in the phone App's graphical interface (GUI).  In the example, [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino), scroll down to function `createTympanRemoteLayout()`.  It has this important section of code:
+Want more detail of how the system actually generates, receives, and interprets the commands?  Want to see the actual lines of code that matter?  This section is for you!
+
+As described earlier, you get to decide what characters are used as commands.  This happens when you define the buttons that you want to appear in the App.  When you create the button, you specify what character(s) the button will send to back to the Tympan when the button is pressed.  As an example, open [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) and scroll down to function `createTympanRemoteLayout()`.  The buttons for the App are defined in this section of code:
 
 ```
   //Add first page to GUI
