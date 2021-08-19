@@ -138,7 +138,7 @@ That's it.  That's all that we had to write to create two pages in the App, each
 If you were to actually dig into the WDRC compressor code in the Tympan Library ([AudioEffectCompWDRC_F32.h](https://github.com/Tympan/Tympan_Library/blob/main/src/AudioEffectCompWDRC_F32.h) and [AudioEffectCompWDRC_F32.cpp](https://github.com/Tympan/Tympan_Library/blob/main/src/AudioEffectCompWDRC_F32.cpp) you could trace `addPage_default()` to `addPage_allParams()` to the addition of individual button groups, such as `addCard_attack()`, to individual buttons via `addCardPreset_UpDown()` (which is a general-purpose function in [SerialManager_UI.h](https://github.com/Tympan/Tympan_Library/blob/main/src/SerialManager_UI.h) or [SerialManager_UI.cpp](https://github.com/Tympan/Tympan_Library/blob/main/src/SerialManager_UI.cpp)) and finally to `addButtons_presetUpDown()`.  This is where the three buttons are made to control the attack time:
 
 ```
-virtual void addButtons_presetUpDown(TR_Card *card_h, const String field_name, const String down_cmd, const String up_cmd) {
+void addButtons_presetUpDown(TR_Card *card_h, const String field_name, const String down_cmd, const String up_cmd) {
   if (card_h == NULL) return;
 
   String prefix = getPrefix();    //3 character code.  getPrefix() is here in SerialManager_UI.h, unless it is over-ridden in the child class somewhere
