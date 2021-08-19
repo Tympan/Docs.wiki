@@ -34,14 +34,14 @@ Want more detail of how the system actually generates, receives, and interprets 
 As described earlier, you get to decide what characters are used as commands.  This happens when you define the buttons that you want to appear in the App.  When you create the button, you specify what character(s) the button will send to back to the Tympan when the button is pressed.  As an example, open [06-AppTutorial/BasicGain_wApp](https://github.com/Tympan/Tympan_Library/blob/main/examples/06-AppTutorial/BasicGain_wApp/BasicGain_wApp.ino) and scroll down to function `createTympanRemoteLayout()`.  The buttons for the App are defined in this section of code:
 
 ```
-    //Add a "-" digital gain button with the Label("-"); Command("K"); Internal ID ("minusButton"); and width (4)
-    card_h->addButton("-","K","minusButton",4);  //displayed string, command, button ID, button width (out of 12)
+//Add a "-" digital gain button with the Label("-"); Command("K"); Internal ID ("minusButton"); and width (4)
+card_h->addButton("-","K","minusButton",4);  //displayed string, command, button ID, button width (out of 12)
 
-    //Add an indicator that's a button with no command:  Label (value of the digital gain); Command (""); Internal ID ("gain indicator"); width (4).
-    card_h->addButton("","","gainIndicator",4);  //displayed string (blank for now), command (blank), button ID, button width (out of 12)
-  
-    //Add a "+" digital gain button with the Label("+"); Command("K"); Internal ID ("minusButton"); and width (4)
-    card_h->addButton("+","k","plusButton",4);   //displayed string, command, button ID, button width (out of 12)
+//Add an indicator that's a button with no command:  Label (value of the digital gain); Command (""); Internal ID ("gain indicator"); width (4).
+card_h->addButton("","","gainIndicator",4);  //displayed string (blank for now), command (blank), button ID, button width (out of 12)
+
+//Add a "+" digital gain button with the Label("+"); Command("K"); Internal ID ("minusButton"); and width (4)
+card_h->addButton("+","k","plusButton",4);   //displayed string, command, button ID, button width (out of 12)
 ```
 
 Note that it creates three buttons.  One button is created with the command simply being a lower-case `'k'`.  Another button is created with command simply being an upper-case `'K'`.  
@@ -49,10 +49,10 @@ Note that it creates three buttons.  One button is created with the command simp
 When the human user taps on that first button, the phone sends the letter `'k'` to the Tympan over the Bluetooth connection.  The Tympan's Bluetooth module receives the message and tells the Tympan's central processor that it received a message.  In the Tympan code, look in the `loop()` function for the line that has `ble.available()`.  
 
 ```
-  if (ble.available() > 0) {
-    String msgFromBle; int msgLen = ble.recvBLE(&msgFromBle);
-    for (int i=0; i < msgLen; i++) respondToByte(msgFromBle[i]);
-  }
+if (ble.available() > 0) {
+  String msgFromBle; int msgLen = ble.recvBLE(&msgFromBle);
+  for (int i=0; i < msgLen; i++) respondToByte(msgFromBle[i]);
+}
 ```
 
 This is the part of your code that receives the messages from the Bluetooth module (`ble`).  The message might have more than one character, so the code above loops over each character in the received message.  In this simple example, there will be just one character: `'k'`.  To see what the system will do with the `'k'`, scroll down to look at the `respondToByte()` function.
