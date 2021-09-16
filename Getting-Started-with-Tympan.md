@@ -168,6 +168,6 @@ After playing with these first two programs, go forth and try out many more exam
 
 Below is a table with a brief synopsis of the functionality of some available programs. All should have been added with the [Tympan Library](#tympan-library) plus more!
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ExampleTable_1_2.PNG" width="90%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ExampleTable_1.PNG" width="90%"/></div>
 
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ExampleTable_2_2.PNG" width="90%"/></div>
