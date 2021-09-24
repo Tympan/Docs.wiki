@@ -4,7 +4,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 * Before the Tympan can connect with the App, it must be first connected to your Android device. 
 
-* Go to the *Bluetooth Settings* on your device to connect. The Tympan should show up under *available devices* as an 8 digit serial. All serials will most likely begin with "RNBT". 
+* Go to the *Bluetooth Settings* on your device to connect. The Tympan should show up under *available devices* as an 8 digit serial. All serials will most likely begin with "BC" for a Tympan RevE ("RNBT" for Tympan RevD). 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/BT-menu.jpg" width="70%"/></div><b/>
 
