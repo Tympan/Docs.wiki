@@ -6,11 +6,11 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 * Go to the *Bluetooth Settings* on your device to connect. The Tympan should show up under *available devices* as an 8 digit serial. All serials will most likely begin with "RNBT". 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/bt-settings.png" width="70%"/></div><b/>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/BT-menu.jpg" width="70%"/></div><b/>
 
 * Your device may give you the option to rename this pairing. This is your choice, however when connecting to the App, the device will still show up as the serial number.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/tympan-1.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Rename-Tympan.jpg" width="70%"/></div></b>
 
 * Your mobile device remembers the Tympan and you should not have to reconnect to your Android device again.
 
@@ -32,11 +32,15 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_Settings.jpg" width="40%"/></div></b>
 
-* Select **Scan for Devices** and select your Tympan's serial number.
+* Select **Scan for Devices** and select your Tympan's serial number once "Scanning BLE..." disappears.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_devices.jpg" width="40%"/></div></b>
 
-* The app will communicate if the Tympan was paired successfully.
+* The App displays "Connecting..." once it has made contact with the Tympan and "Receiving..." when it is receiving information from the Tympan to create the GUI. Wait until after "Receiving..." disappears to switch to the GUI. 
+
+<p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connecting.jpg" width="40%"/><align="right"></div><align="center"><img  src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Receiving.jpg" width="40%"/><div>
+
+* The App will communicate if the Tympan was paired successfully. Now you can open the GUI!
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connected.jpg" width="40%"/></div></b>
 
