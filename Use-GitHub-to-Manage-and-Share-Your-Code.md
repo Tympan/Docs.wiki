@@ -39,7 +39,7 @@ Before you can share your code with the Tympan community, first you need to crea
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/createNewRepo.png" width="80%"/></div><b/>
 </a>
 
-* Now we will copy the repo you just created to your local computer. On GitHub.com, navigate to the main page of the repository. Above the list of files, click "Code".
+* Now we will set up the repo on your local computer. You will copy your code here later. On GitHub.com, navigate to the main page of the repository. Above the list of files, click "Code".
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/codeButton.png" width="40%"/></div><b/>
 
@@ -54,17 +54,21 @@ Before you can share your code with the Tympan community, first you need to crea
 
 ## Commit Files to Your Repo Using "Commit" and "Push"
 
-* Now we are going to add your code to your repo. In GitHub Desktop, click "Show in Explorer" to get the local directory of your repo. Now open a new File Explorer and locate where your code is saved locally. Copy everything in your local directory and paste it in your repo directory. 
+* Now we are going to add your code to your repo. In GitHub Desktop, click "Show in Explorer" to get the local directory of your repo. 
+
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/showInExplorer.png" width="80%"/></div><b/>
+
+* Now open a new File Explorer and locate where your code is saved locally. Copy everything in your local directory and paste it in your repo directory. 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/moveFiles.png" width="80%"/></div><b/>
 
-* Return to GitHub Desktop. Notice that the application has refreshed and shows the new files you added to the repo directory under the Changes heading.
+* Return to GitHub Desktop. Notice that the application has refreshed and shows the new files you added to the repo directory under the Changes heading. These changes are not saved and uploaded to the repo until you “commit” and “push” them 
 
-* Create a commit message in the "Summary" input. Something simple, like "Add code" is fine. Once you are happy with your changes and commit message, click "Commit to main".
+* Create a commit message in the "Summary" input. Something simple, like "Add code" is fine. Once you are happy with your changes and commit message, click "Commit to main". The changes are now saved to your local repo.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/commit.png" width="80%"/></div><b/>
 
-* To get these changes to GitHub.com, in the upper righthand corner click "Push origin".
+* To upload these changes to GitHub.com, in the upper righthand corner click "Push origin".
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/push.png" width="80%"/></div><b/>
 
