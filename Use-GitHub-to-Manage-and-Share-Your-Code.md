@@ -60,9 +60,9 @@ Before you can share your code with the Tympan community, first you need to crea
 
 * Now open a new File Explorer and locate where your code is saved locally. Copy everything in your local directory and paste it in your repo directory. 
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/moveFiles.png" width="80%"/></div><b/>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/moveFiles.png" width="90%"/></div><b/>
 
-* Return to GitHub Desktop. Notice that the application has refreshed and shows the new files you added to the repo directory under the Changes heading. These changes are not saved and uploaded to the repo until you “commit” and “push” them 
+* Return to GitHub Desktop. Notice that the application has refreshed and shows the new files you added to the repo directory under the Changes heading. These changes are not saved and uploaded to the repo until you “commit” and “push” them.
 
 * Create a commit message in the "Summary" input. Something simple, like "Add code" is fine. Once you are happy with your changes and commit message, click "Commit to main". The changes are now saved to your local repo.
 
