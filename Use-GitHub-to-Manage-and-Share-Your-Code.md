@@ -88,4 +88,4 @@ Before you can share your code with the Tympan community, first you need to crea
 
 * In the upper righthand corner click "Fetch origin". GitHub Desktop tells you there is a new commit not present on your local copy. Click "Pull origin" to get these changes on your computer.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/pull.png" width="80%"/></div><b/>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/pull.png" width="90%"/></div><b/>
