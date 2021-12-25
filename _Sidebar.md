@@ -8,4 +8,5 @@
 * [Using GitHub to Manage and Share Your Code](https://github.com/Tympan/Docs/wiki/Use-GitHub-to-Manage-and-Share-Your-Code)
 * [Using GitHub Desktop to Access Tympan Library](https://github.com/Tympan/Docs/wiki/Using-Github-Desktop)
 * [Program the Tympan from a Single Hex File](https://github.com/Tympan/Docs/wiki/Program-the-Tympan-from-a-Single-Hex-File)
+* [Program the Tympan using VS Code + Platform IO](https://github.com/Tympan/Docs/wiki/Program-the-Tympan-using-VS-Code-and-Platform-IO)
 * [Setting up a Bluetooth Terminal (Obsolete)](https://github.com/Tympan/Docs/wiki/Setting-up-a-Bluetooth-Terminal-(Obsolete))
