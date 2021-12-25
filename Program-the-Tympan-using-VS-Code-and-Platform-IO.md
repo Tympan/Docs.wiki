@@ -30,3 +30,8 @@ The benefits of VS Code are
     
     <img src="https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_Import_Tympan_Library.PNG" height =200/>
     <img src="https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_Import_Tympan_Library2.PNG" height =200/>
+
+### Programming for Arduino in VSCode + PlatformIO
+
+### Other References
+- https://www.youtube.com/watch?v=dany7ae_0ks
