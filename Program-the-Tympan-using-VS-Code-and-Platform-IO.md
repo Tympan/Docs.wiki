@@ -69,6 +69,10 @@ In the [AudioPassThru](https://github.com/Tympan/Tympan_Library/tree/main/exampl
 
 - Connect your Tympan, click the upload button, then check that it was successful. 
 
+
+***
+
+
 ### AudioPassThru Example Code
 - This includes one additional line: `#include <tympan.h>`
 
