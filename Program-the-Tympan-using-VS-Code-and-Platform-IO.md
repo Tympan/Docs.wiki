@@ -14,6 +14,8 @@ The benefits of VS Code are
     <img src="https://github.com/Tympan/Docs/blob/master/Images/Install_PlatformIO.png" height=200/>
 
 ### Create a Project
+- Convert .ino files to .cpp
+- #include <Arduino.h>
 (For reference, see Platform IO's [QuickStart Guide](https://docs.platformio.org/en/latest//integration/ide/vscode.html#quick-start))
 - Click on the Home button, then choose to start a "New Project".  Or alternatively, you can "Import an Arduino Project" or "Open Project" that already exists.<br>
 
