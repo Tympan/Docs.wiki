@@ -65,11 +65,11 @@ In the [AudioPassThru](https://github.com/Tympan/Tympan_Library/tree/main/exampl
     - Clean: This cleans out your compiled files so that your build is fresh.  Choose this if you are running into issues.
     - Serial Monitor: This opens a serial terminal, which is useful for seeing "printf" statements during debugging, or for sending serial commands to control the Tympan.
 
-<img src= "https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_Toolbar.PNG" height=200/>
+<img src= "https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_Toolbar.PNG" height=100/>
 
 - Connect your Tympan, click the upload button, then check that it was successful. 
 
-### AudioPassThru
+### AudioPassThru Example Code
 - This includes one additional line: `#include <tympan.h>`
 
 ```
