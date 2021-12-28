@@ -27,30 +27,25 @@ For this tutorial, we are going to add the Tympan library by editing the `platfo
 
     <img src="https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_INI_File.PNG" height=200/>
 
-- Open `platformio.ini` and add the following library dependencies that include the Tympan library, as well as Teensy libraries that it depends on.  When you later build your code, it will pull these libraries into your project folder.
+- Open `platformio.ini` and add Tympan to the list of library dependencies.  When you build your code, it will pull the library into your project folder.
 `
 lib_deps =
     https://github.com/Tympan/Tympan_Library.git
-    https://github.com/PaulStoffregen/Audio.git
-    https://github.com/PaulStoffregen/Wire.git
-    https://github.com/PaulStoffregen/SPI.git
-    https://github.com/PaulStoffregen/SdFat.git
-    https://github.com/PaulStoffregen/SD.git
 `
-
 <img src="https://github.com/Tympan/Docs/blob/master/Images/PlatformIO_INI_File2.PNG" height=300/>
+
 <br><br>
 
-- If you want to go a bit further, you can add a `#` to specify which "commit" version of the library to use: 
+- If you want to go a bit further, you can add a `#` to specify which "commit" of the library to use: 
 ```
 lib_deps = 
     https://github.com/Tympan/Tympan_Library.git#2d29cb8edbb281584668dd799f95eada11826b38
 ```
 
-or which branch to use:
+or which branch of the library to use:
 ```
 lib_deps = 
-    https://github.com/Tympan/Tympan_Library.git#develop
+    https://github.com/Tympan/Tympan_Library.git#main
 ```
 
 ### Building the Audio Pass-Thru Example
