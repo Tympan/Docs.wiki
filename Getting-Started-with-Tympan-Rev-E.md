@@ -135,7 +135,7 @@ This program is a basic input (microphone) to output (headphones) program and do
 
 <b>- Plug headphones into the *Black* headphone jack. If the program uploaded successfully, you should immediately hear the  audio as it passes through from microphone to earphone.</b>
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/HeadphoneJack-6_2020.png" width="70%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/92cb48f6cc959a333f9d2b68d5a7c713fac6d7ff/Images/Rev_E_In_out-01.jpg" width="70%"/></div>
 
 
 - The program is now loaded on the the Tympan and you can unplug the USB and walk around, hearing things in your environment differently than before
