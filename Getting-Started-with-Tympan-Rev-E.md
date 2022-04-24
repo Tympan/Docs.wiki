@@ -1,6 +1,4 @@
 
-# Getting Started with Tympan Rev E
-
 1. [What's in the Box?](#whats-in-the-box)
 
 2. [Install Software](#install-software)
@@ -11,7 +9,6 @@
 
 5. [Try More Examples](#try-more-examples)
 
-------------------------------
 ------------------------------
 # What's in the Box?
 <div align="middle" ><img src="https://github.com/Tympan/Docs/blob/83e04a960a220195f0e1523a1848ecd0c83b3b74/Images/Rev_E_Whatsinthebox.jpg" width="60%"/></div>
