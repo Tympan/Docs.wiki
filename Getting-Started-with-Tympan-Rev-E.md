@@ -9,7 +9,7 @@
 
 5. [Try More Examples](#try-more-examples)
 
-<p>_Note: If you have the older version of Tympan (Rev D) please visit the page: [Getting Started with Tympan Rev D](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)_</p>
+_<p>Note: If you have the older version of Tympan (Rev D) please visit the page: [Getting Started with Tympan Rev D](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)</p>_
 
 ------------------------------
 
