@@ -1,8 +1,8 @@
 **Wiki**
 
 * [Home](https://github.com/Tympan/Docs/wiki)
-* [Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)
-* [Getting Started with Tympan](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-E)
+* [Getting Started with Tympan Rev D](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)
+* [Getting Started with Tympan Rev E](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-E)
 * [Getting Started with TympanRemote App](https://github.com/Tympan/Docs/wiki/Getting-Started-with-TympanRemote-App)
 * [Making a GUI in TympanRemoteApp](https://github.com/Tympan/Docs/wiki/Making-a-GUI-in-the-TympanRemote-App)
 * [Format for Commands from the Tympan App](https://github.com/Tympan/Docs/wiki/Format-for-Commands-from-the-Tympan-Remote-App)
