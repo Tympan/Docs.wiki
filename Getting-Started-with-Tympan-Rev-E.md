@@ -14,7 +14,7 @@
 ------------------------------
 ------------------------------
 # What's in the Box?
-<div align="middle" ><img src="https://github.com/Tympan/Docs/blob/83e04a960a220195f0e1523a1848ecd0c83b3b74/Images/Rev_E_Casing.jpg" width="60%"/></div>
+<div align="middle" ><img src="https://github.com/Tympan/Docs/blob/83e04a960a220195f0e1523a1848ecd0c83b3b74/Images/Rev_E_Whatsinthebox.jpg" width="60%"/></div>
 
 
 ### You should have received:
