@@ -9,7 +9,7 @@
 
 5. [Try More Examples](#try-more-examples)
 
-Note: If you have the older version of Tympan (Rev D) please visit the page: [Getting Started with Tympan Rev D](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)
+<p>Note: If you have the older version of Tympan (Rev D) please visit the page: [Getting Started with Tympan Rev D](https://github.com/Tympan/Docs/wiki/Getting-Started-with-Tympan-Rev-D)</p>
 ------------------------------
 # What's in the Box?
 <div align="middle" ><img src="https://github.com/Tympan/Docs/blob/83e04a960a220195f0e1523a1848ecd0c83b3b74/Images/Rev_E_Whatsinthebox.jpg" width="60%"/></div>
