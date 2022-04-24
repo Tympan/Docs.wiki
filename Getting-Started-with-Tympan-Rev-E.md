@@ -107,9 +107,9 @@ Go through the following steps to ensure your PC has the correct software before
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/ab8065ceff1a4ea8275fd607398fc4d2f2465708/Images/Rev_E_power-01.png" width="70%"/></div></b>
 
-- Power the Tympan "On" using the white switch on the side, blue blinking LED light indicates power. You should also see the message that the device drivers are being installed
+- Power the Tympan "On" using the white switch on the side, green blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Power-On-6_2020.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/a56e4301b54f5dd16604a44ca7473a4e52c7b357/Images/Rev_E_dial_and_switch-01.jpg" width="70%"/></div></b>
 
 ### Select COM port
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
