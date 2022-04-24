@@ -10,7 +10,6 @@
 5. [Try More Examples](#try-more-examples)
 
 ------------------------------
-------------------------------
 # What's in the Box?
 <div align="middle" ><img src="https://github.com/Tympan/Docs/blob/master/Images/Out-of-the-box-6_2020.png" width="60%"/></div>
 
