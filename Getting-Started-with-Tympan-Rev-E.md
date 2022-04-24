@@ -123,7 +123,7 @@ NOTE: if you already had the Tympan plugged in, prior to starting this section, 
 
 ### Audio Pass-Thru
 
-This program is a basic input (microphone) to output (headphones) program and does not apply any gain, so the blue volume (gain) knob will not function.
+This program is a basic input (microphone) to output (headphones) program and does not apply any gain, so the black volume (gain) knob will not function.
 
 - Under *File* menu, select *Examples*
 - Scroll down to the bottom of the list and you will see the *Tympan Library* previously downloaded. If you have not done this, return to the [Tympan Library](#tympan-library) section.
@@ -145,7 +145,7 @@ This program is a basic input (microphone) to output (headphones) program and do
 
 This is also a basic input and output program, but one that does apply gain.
 
-**WARNING NOTE: Before putting on headphones with this program make sure the *Gain* is turned all the way down, by turning the *Blue Knob* all the way to the left, then slowly increase the Gain to a comfortable setting.**
+**WARNING NOTE: Before putting on headphones with this program make sure the *Gain* is turned all the way down, by turning the *Black Knob* all the way to the left, then slowly increase the Gain to a comfortable setting.**
 
 <div align="middle"><img src="https://github.com/Tympan/Docs/blob/03e111027513718baf9837be7788150d9f4b2431/Images/Rev_E_dial_and_switch_volume%20down-01.jpg" width="60%"/></div>
 
@@ -160,7 +160,7 @@ This is also a basic input and output program, but one that does apply gain.
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
 
 - Under *Tools* menu, select *Serial Monitor*. A new pop up window will appear
-- Start to slowly turn the Blue Knob and observe the volume level changes in the Serial Monitor window.
+- Start to slowly turn the Black Knob and observe the volume level changes in the Serial Monitor window.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/SerialMonitor.png" width="70%"/></div></b>
 
