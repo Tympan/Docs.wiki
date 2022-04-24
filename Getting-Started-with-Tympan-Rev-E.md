@@ -25,7 +25,7 @@
 - Rechargeable Li-ion battery included on Audio Board
 
 
-<div align="middle"><img src="https://github.com/Tympan/Docs/blob/b9f47a0a2aeb257faff43ca9e9eb18154ad13b2a/Images/Rev_E_casing_board.png" width="60%"/></div>
+<div align="middle"><img src="https://github.com/Tympan/Docs/blob/f90c09536705b310b4215396ea98d8bee09fc79e/Images/Rev_E_casing_board-01.png" width="60%"/></div>
 
 
 ### Additional items you will need:
