@@ -105,11 +105,11 @@ Go through the following steps to ensure your PC has the correct software before
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see red LED lights indicating the Tympan is charging.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/ab8065ceff1a4ea8275fd607398fc4d2f2465708/Images/Rev_E_power-01.png" width="70%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/ab8065ceff1a4ea8275fd607398fc4d2f2465708/Images/Rev_E_power-01.png" width="50%"/></div></b>
 
 - Power the Tympan "On" using the white switch on the side, green blinking LED light indicates power. You should also see the message that the device drivers are being installed
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/4b5a8080183ad00693f403941ef13d91b0d93579/Images/Rev_E_dial_and_switch_02-01.jpg" width="60%"/></div></b>
+<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/4b5a8080183ad00693f403941ef13d91b0d93579/Images/Rev_E_dial_and_switch_02-01.jpg" width="50%"/></div></b>
 
 ### Select COM port
 - Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
