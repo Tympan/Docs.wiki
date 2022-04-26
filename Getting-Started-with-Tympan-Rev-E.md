@@ -18,7 +18,7 @@ _<p>Note: If you have the older version of Tympan (Rev D) please visit the page:
 
 
 ### You should have received:
-- A 3D printed case which encloses
+- A 3D printed case which encloses:
 	- Tympan Audio Board 
 	- Modified Teensy 4.1 add-on programmed with the WDRC_8BandFIR_wBT
 - USB Cable 
@@ -57,7 +57,7 @@ Go through the following steps to ensure your PC has the correct software before
 </p>
 
 <b><b>
-- Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
+- Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options. _(For information on the installation on Macintosch and Linux, and details on the Teensyduino please visit the [Teensyduino download and installation PJRC website ](https://www.pjrc.com/teensy/td_download.html).)_
 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensyduino_1.54_7_2021.PNG" width="50%"/></div></b>
