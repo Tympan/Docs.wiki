@@ -57,7 +57,8 @@ Go through the following steps to ensure your PC has the correct software before
 </p>
 
 <b><b>
-- Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options. _(For information on the installation on Macintosch and Linux, and details on the Teensyduino please visit the [Teensyduino download and installation PJRC website ](https://www.pjrc.com/teensy/td_download.html).)_
+- Download and install the [Teensyduino Add-On](https://www.pjrc.com/teensy/td_download.html "Teensyduino Add-On"). It is fine to select all the default options.
+(For information on the installation on Macintosch and Linux please visit the [Teensyduino download and installation page on the PJRC website ](https://www.pjrc.com/teensy/td_download.html).)
 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensyduino_1.54_7_2021.PNG" width="50%"/></div></b>
