@@ -14,7 +14,7 @@ _<p>Note: If you have the older version of Tympan (Rev D) please visit the page:
 ------------------------------
 
 # What's in the Box?
-<div align="middle" ><img src="https://github.com/Tympan/Docs/blob/83e04a960a220195f0e1523a1848ecd0c83b3b74/Images/Rev_E_Whatsinthebox.jpg" width="60%"/></div>
+<div align="middle" ><img src="https://github.com/Tympan/Docs/blob/4480a9e0c3fe42c4a87ff4d5a7d3376497fc67dd/Images/Rev_E_WhatsintheBox.jpg" width="60%"/></div>
 
 
 ### You should have received:
