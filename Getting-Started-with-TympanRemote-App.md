@@ -16,7 +16,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Rename-Tympan.jpg" width="70%"/></div></b>
 
-* Your mobile device remembers the Tympan and you should not have to reconnect to your Android device again.
+* After this instance of pairing the Tympan to your phone, your phone should remember the Tympan so that you should not have to manually pair to your phone again.
 
 ## Connect the Tympan to the TympanRemote App
 
