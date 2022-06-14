@@ -6,7 +6,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 * Go to the *Bluetooth Settings* on your device and make sure BT is turned on.
 
-* Then, still within your phone's *Bluetooth Settings* page, you need to connect to the Tympan. If you have never connected to your Tympan, you will need to "Pair New Device".
+* Then, still within your phone's *Bluetooth Settings* page, you need to connect to the Tympan. If you have never connected to your Tympan, you may need to hit a button in your phone's Bluetooth page called "Scan" or "Pair New Device".
 
 * The Tympan should show up under *available devices* as an 8 digit serial. All serials will most likely begin with "BC" for a Tympan RevE ("RNBT" for Tympan RevD). The Tympan might show up as two entries (both as a bluetooth headset and as a bluetooth device).  You can choose to pair with either entry for the Tympan.
 
