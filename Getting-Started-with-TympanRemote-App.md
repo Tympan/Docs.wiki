@@ -18,7 +18,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 * After this instance of pairing the Tympan to your phone, your phone should remember the Tympan so that you should not have to manually pair to your phone again.
 
-## Getting and Starting the TympanRemote App
+## Getting the TympanRemote App
 
 * Before you can use the TympanRemote App, you first need to download the app from the [Android Play Store](https://play.google.com/store/apps/details?id=com.creare.tympanRemote&hl=en) or the [Apple App Store](https://apps.apple.com/us/app/tympan-remote/id1476570878#?platform=ipad).
 
