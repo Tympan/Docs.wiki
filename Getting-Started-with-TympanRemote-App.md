@@ -47,7 +47,7 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 2. Have you paired your Tympan to your phone before?
 3. If both of the above are true, turn off your phone's bluetooth, turn it back on, restart the Tympan app, rescan.
 
-* After tapping on your Tympan in the Devices list, the App displays "Connecting...".  Once it has made contact with your Tympan, the App displays "Receiving..." while it is receiving information from the Tympan to create the Apps pages and buttons (the GUI). Wait until after "Receiving..." disappears to begin using the App.
+* After finding your Tympan in the Devices list and tapping on it to connect, the App will display "Connecting...".  Once it has makes initla contact with your Tympan, the App will display "Receiving...", which indicates that the App is receiving information from the Tympan to create the pages and buttons (the GUI) that'll be displayed in the App.  Wait until after "Receiving..." disappears to begin using the App.
 
 <p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connecting.jpg" width="40%"/><align="right"></div><align="center"><img  src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Receiving.jpg" width="40%"/><div>
 
