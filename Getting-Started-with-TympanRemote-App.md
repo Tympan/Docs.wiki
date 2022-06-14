@@ -51,11 +51,11 @@ The TympanRemote App allows you to control your Tympan from your mobile device!
 
 <p align="center"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connecting.jpg" width="40%"/><align="right"></div><align="center"><img  src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Receiving.jpg" width="40%"/><div>
 
-* The App will communicate if the Tympan was paired successfully. Now you can open the GUI!
+* Once it has finished Receiving, the App will indicate that the Tympan is connected. Now you can switch over to the GUI!
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TympanRemote_App_BLE_Connected.jpg" width="40%"/></div></b>
 
-* Open the GUI by selecting the up and down arrows on the bottom of the page. 
+* Switch to the GUI by selecting the up/down-arrow icon on the bottom of the page. 
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/TapForGUI.png" width="40%"/></div></b>
 
