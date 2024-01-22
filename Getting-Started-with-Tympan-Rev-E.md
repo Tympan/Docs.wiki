@@ -46,7 +46,7 @@ Go through the following steps to ensure your PC has the correct software before
 
 ### Arduinio IDE and Teensyduino Add-On
 
-- Download and install the latest 1.8.x version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Do _not_ use any of the newer 2.x versions of the Arduino IDE.
+- Download and install the latest 1.8.x version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). **Do _not_ use any of the newer 2.x versions of the Arduino IDE.**
 
 <b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/Arduino_1.8.15DL.PNG)</b>
 
@@ -73,7 +73,7 @@ Go through the following steps to ensure your PC has the correct software before
 ### Tympan Library
 
 - Go to the [Tympan Library](https://github.com/Tympan/Tympan_Library "Tympan Library") in Github. 
-- If you are familiar with Github, select *Code* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\HGeithner\Documents\Arduino\libraries\Tympan_Library`
+- If you are familiar with Github, select *Code* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\HGeithner\Documents\Arduino\libraries\Tympan_Library`.  Once cloned, be sure you are using the `main` branch and not some side branch.
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Github1.png" width="80%"/></div></b>
 
@@ -97,11 +97,6 @@ Go through the following steps to ensure your PC has the correct software before
 - Under *Tools* menu, choose *Board* and select *Teensy 4.1* (select *Teensy 3.6* for RevD)
 
 <b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy_4.1_7_2021.PNG" width="70%"/></div></b>
-
-- Under *Tools* menu, choose *USB Type* and select *Serial + MIDI + Audio*
-
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/USB_Type_7_2021.PNG" width="70%"/></div></b>
-
 
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see a red LED light on the side of the Tympan indicating that the device is charging.
