@@ -46,7 +46,7 @@ Go through the following steps to ensure your PC has the correct software before
 
 ### Arduinio IDE and Teensyduino Add-On
 
-- Download and install the latest [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Make sure the PC has a USB port as you will need it to connect to the Tympan later.
+- Download and install the latest 1.8.x version of the [Arduino IDE](https://www.arduino.cc/en/Main/Software "Arduino IDE") software to your PC (not the web-based editor). Do _not_ use any of the newer 2.x versions of the Arduino IDE.
 
 <b>![ArduinoDL](https://github.com/Tympan/Docs/blob/master/Images/Arduino_1.8.15DL.PNG)</b>
 
