@@ -162,6 +162,14 @@ This is also a basic input and output program, but one that does apply gain.
 
 After playing with these first two programs, go forth and try out many more examples from the Library! 
 
+# Compile Time
+
+In trying these two examples, you probably noticed that it can take several minutes to compile and upload a sketch to the Tympan.  Several minutes can feel like a long time.  Sorry!  Do be aware, though, that it only takes this long to compile a program the **first** time that you compile it.  If you make changes to the program and re-compile, it re-compiles much faster.  Phew.
+
+Some people (people like me), can tolerate that long compile time as long as they are sure that the computer is doing something.  The Arduino IDE, however, hides all compilation activity.  It's actually working really hard, but as long as everything is going OK, it doesn't print anything to the screen while it's compiling.  Would you like to see some of that activity?  If that's something that you would enjoy (it is absolutely not required), you can tell the Arduino IDE to be more verbose while it is compiling.  Go under the Arduino IDE's "File" menu, select "Preferences", and then check the little box next to "Show verbose output during:" and choose the one for "compilation".  This is totally optional! 
+
+![verbose](https://github.com/Tympan/Docs/assets/1806494/2c8229ae-a136-434c-8c20-5c6da9011df3)
+
 # Try More Examples!
 
 Below is a table with a brief synopsis of the functionality of some available programs. All should have been added with the [Tympan Library](#tympan-library) plus more!
