@@ -11,9 +11,6 @@ _<p>Note: If you have the older version of Tympan (Rev D or E) please visit the 
 # What's in the Box?
 ![Rev F Kit Crop](https://github.com/Tympan/Docs/assets/6284057/bc555892-c175-4c30-9c9d-433df174426d)
 
-
-
-
 ### You should have received:
 - A 3D printed case which encloses:
 	- Tympan Audio Board 
@@ -81,27 +78,21 @@ Go through the following steps to ensure your PC has the correct software before
 	
 # Connect the Tympan to Arduino IDE
 
-### Set up the Arduino IDE
-- Re-open the Arduino IDE
-- Under *Tools* menu, choose *Board* and select *Teensy 4.1* (select *Teensy 3.6* for RevD)
-
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/Teensy_4.1_7_2021.PNG" width="70%"/></div></b>
-
 ### Connect Tympan to PC
 - Using the micro USB cable, connect Tympan to PC, you will see a red LED light on the side of the Tympan indicating that the device is charging.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/ab8065ceff1a4ea8275fd607398fc4d2f2465708/Images/Rev_E_power-01.png" width="50%"/></div></b>
+![chargeLED](https://github.com/Tympan/Docs/assets/6284057/3d3b75c5-3d8f-4687-86cf-13316d3e9718)
 
-- Power the Tympan "On" using the white switch on the side, green blinking LED light indicates power. You should also see the message that the device drivers are being installed
+- Power the Tympan "On" using the white switch on the side, blue fading LED light indicates BLE status, and the Red and Green LEDs will toggle back and forth. You may also see a message that device drivers are being installed.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/4b5a8080183ad00693f403941ef13d91b0d93579/Images/Rev_E_dial_and_switch_02-01.jpg" width="50%"/></div></b>
+![StartupBehavior](https://github.com/Tympan/Docs/assets/6284057/01751cb2-ed52-451b-8a38-2b2b1cb9ec9b)
 
-### Select COM port
-- Under *Tools* menu, select *Port* and select the *Com* port paired with the *Teensy*
+### Select Board and COM
+If you give the Arduino IDE and your computer e bit of time, you can then select the board drop-down to find the Teensy 4.1 listed as connected to a viable serial port.
 
-<b><div align="middle"><img src="https://github.com/Tympan/Docs/blob/master/Images/ComPort_9-2021.PNG" width="70%"/></div></b>
+<img width="679" alt="SelectTeensy" src="https://github.com/Tympan/Docs/assets/6284057/633ed9b7-597a-4cca-9747-a93f6571925f">
 
-NOTE: if you already had the Tympan plugged in, prior to starting this section, you may need to power cycle the unit
+If you don't see the Teensy 4.1 listed, you may need to unplug and re-plug your Tympan.
 
 
 # Try Some Examples
