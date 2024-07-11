@@ -85,7 +85,7 @@ Go through the following steps to ensure your PC has the correct software before
 
 - Power the Tympan "On" using the white switch on the side, blue fading LED light indicates BLE status, and the Red and Green LEDs will toggle back and forth. You may also see a message that device drivers are being installed.
 
-![StartupBehavior](https://github.com/Tympan/Docs/assets/6284057/01751cb2-ed52-451b-8a38-2b2b1cb9ec9b)
+![TympanStartup](https://github.com/Tympan/Docs/assets/6284057/6be1c20a-99d0-4e3d-b932-6526653d4fe0)
 
 ### Select Board and COM
 If you give the Arduino IDE and your computer e bit of time, you can then select the board drop-down to find the Teensy 4.1 listed as connected to a viable serial port.
