@@ -41,7 +41,6 @@ Go through the following steps to ensure your PC has the correct software before
 
 <img width="900" alt="ArduinoIDE2_scrnsht" src="https://github.com/Tympan/Docs/assets/6284057/0e143027-faa4-4bb7-b3c7-523a356d4555">
 
-
 - Open the Arduino IDE, and you will see a blank Sketch window
 
 <img width="676" alt="newSketch" src="https://github.com/Tympan/Docs/assets/6284057/d9a2db08-0e8c-4f88-a212-aa417d536e34">
@@ -52,11 +51,12 @@ Go through the following steps to ensure your PC has the correct software before
 
 - Next, go to the main Arduino window and open the Boards Manager by clicking on the board icon. Then do a search for "Teensy". Install the latest version.
 
-<img width="682" alt="BoardManager" src="https://github.com/Tympan/Docs/assets/6284057/79eb905d-be3c-4804-8830-bf3968911fb2">
+<img width="682" alt="BoardManager" src="https://github.com/user-attachments/assets/29cf5894-a103-49ea-bab4-b7875ef207dc">
 
 (For information on the installation and alternative ways to perform the installation please visit the [Teensyduino](https://www.pjrc.com/teensy/td_download.html) download and installation page on the PJRC website)
 
 ### Install The Tympan Library
+
 
 - Go to the [Tympan Library](https://github.com/Tympan/Tympan_Library "Tympan Library") in Github. 
 - If you are familiar with Github, select *Code* and clone  it directly to where the Arduino IDE looks for libraries. For example `C:\Users\HGeithner\Documents\Arduino\libraries\Tympan_Library`.  Once cloned, be sure you are using the `main` branch and not some side branch.
