@@ -16,7 +16,7 @@ When you program the Tympan using the Arduino IDE, it compiles the code into a h
 2. Download and install [Teensyduino](https://www.pjrc.com/teensy/td_download.html).  If you've programmed the Tympan before, then it should be already installed.  There are options for Windows, Mac, and Linux.  It is fine to select all the default options.
 
 3. Locate the two applications we will use: **_teensy.exe_** and **_teensy_reboot.exe_**.
-- On Windows 11, open `%localappdata%\Local\Arduino15\packages\teensy\tools\teensy-tools\`
+- On Windows 11, open `%localappdata%\Arduino15\packages\teensy\tools\teensy-tools\`
 - On Windows 10, open `C:\Program Files (x86)\Arduino\hardware\tools\`
 
      <img src="https://github.com/Tympan/Docs/blob/master/Images/Hex_TeensyFolder_Win10.png" width="70%"/>
